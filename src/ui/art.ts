@@ -2,7 +2,7 @@
 declare const __ART__: string[];
 const have = new Set(__ART__);
 const ALIAS: Record<string, string> = {
-  bg_platform_gate_dead: "bg_platform_gate", bg_exchange_choir: "bg_exchange", bg_crossing_hound: "bg_crossing", bg_platform_train_leaving: "bg_platform_train",
+  bg_platform_gate_dead: "bg_platform_gate", bg_exchange_choir: "bg_exchange", bg_crossing_hound: "bg_crossing", bg_platform_train_leaving: "bg_platform_train", conductor_neutral: "enemy_conductor",
 };
 const PAL: Record<string, string[]> = { rei: ["#f0762b", "#23335e", "#17171f"], midori: ["#f4c430", "#efe4c8", "#15362f"], toba: ["#6d2c52", "#c9b59a", "#4c4a52"], onodera: ["#6f7f8c", "#d8d2c2", "#30302f"], conductor: ["#1b2036", "#f5efe0", "#e2471f"],
   ticket: ["#d9d2bd", "#e2471f", "#2b3350"], choir: ["#2f7f6d", "#efe4c8", "#d8352a"], hound: ["#f2a63a", "#d8352a", "#4b57b8"],

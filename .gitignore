@@ -4,3 +4,4 @@ release/
 private/
 *.log
 .shots/
+__pycache__/

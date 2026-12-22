@@ -13,18 +13,17 @@ def cut(im):
     b=np.concatenate([a[:12].reshape(-1,3),a[:,:12].reshape(-1,3),a[:,-12:].reshape(-1,3)]); K=np.median(b,0)
     m=np.minimum(a[...,0],a[...,2])-a[...,1]; kk=min(K[0],K[2])-K[1]
     if kk<120: raise SystemExit(f'background is not magenta enough: {K}')
-    r=m/kk; al=1-np.clip((r-.34)/(.86-.34),0,1)
-    # partial alpha is only believable next to real background; inside the figure it is paint
-    bg=Image.fromarray(((r>.8)*255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9)); near=np.asarray(bg)>0; al=np.where(near,al,1.0)
-    F=np.where(al[...,None]>.02,(a-(1-al[...,None])*K)/np.maximum(al[...,None],.02),0)
-    # contaminated rim: pull hue from solid neighbours a few pixels inside
-    solid=(al>.995)&~(np.asarray(Image.fromarray(((al<.5)*255).astype(np.uint8)).filter(ImageFilter.MaxFilter(7)))>0)
-    s=solid.astype(np.float32); num=F*s[...,None]; den=s.copy()
-    for _ in range(3):
-        num=np.stack([blur(num[...,c]) for c in range(3)],-1); den=blur(den)
-    inn=num/np.maximum(den,1e-4)[...,None]; rim=near&(al>.02)&(den>1e-3)
-    exc=(np.minimum(F[...,0],F[...,2])-F[...,1])-(np.minimum(inn[...,0],inn[...,2])-inn[...,1]); fix=np.where(rim,np.clip(exc,0,None),0)
-    F[...,0]-=fix; F[...,2]-=fix
+    # Pixels near real background are judged against the paint just inside the figure (e0 = its own purple-ness),
+    # so plum cloth stays plum while a pink hair tip is recognised as hair seen through key colour.
+    grow=lambda mask,k:np.asarray(Image.fromarray((mask*255).astype(np.uint8)).filter(ImageFilter.MaxFilter(k)))>0
+    r=m/kk; bg=r>.62; near=grow(grow(bg,15),15); deep=~grow(near,5)
+    s=deep.astype(np.float32); e=np.clip(m,0,None)*s
+    for k in (9,15): e=blur(e,k); s=blur(s,k)
+    e0=np.clip(np.where(s>.004,e/np.maximum(s,.004),0),0,kk*.5)
+    al=1-np.clip((m-e0*1.25-5)/(kk*.97-e0*1.25-5),0,1); al=np.where(near,al,1.0)
+    F=np.where(al[...,None]>.03,(a-(1-al[...,None])*K)/np.maximum(al[...,None],.03),0); F=np.clip(F,0,255)
+    x=np.minimum(F[...,0],F[...,2])-F[...,1]; fix=np.where(near,np.clip(x-e0*1.25,0,None),0); F[...,0]-=fix; F[...,2]-=fix
+    al=np.where(al<.03,0,al)
     return Image.fromarray(np.dstack([np.clip(F,0,255),al*255]).round().astype(np.uint8),'RGBA')
 def premul_resize(im,size):
     a=np.asarray(im).astype(np.float32); A=a[...,3:]/255; p=[np.asarray(Image.fromarray(c).resize(size,Image.LANCZOS)) for c in np.moveaxis(np.dstack([a[...,:3]*A,a[...,3]]),-1,0)]

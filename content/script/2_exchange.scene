@@ -12,7 +12,7 @@ ex.040 M@radio:neutral | Anyone still sitting there after the last train. Nobody
 ex.050 R:tired | That's horrible.
 ex.060 M@radio:worried | It worked. Fourteen people that first year. I've got the thank-you letters here.
 @cast rei:left:hurt
-ex.070 N | Desk seven has a mug with a toothbrush in it, and four pencil strokes on the edge of the blotter. They're small and neat, like someone counting.
+ex.070 N | Desk seven has a mug full of toothbrushes, and four pencil strokes on the edge of the blotter. They're small and neat, like someone counting.
 ex.080 N | Haru had a night job with the city that autumn. He told me he was sorting the post.
 ex.090 M@radio:neutral | The board in front of you. If you plug into the line that called us, I can see where it was filed. There should be cards.
 :puzzle cords

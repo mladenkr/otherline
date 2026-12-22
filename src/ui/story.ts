@@ -26,7 +26,7 @@ async function step(c: Campaign, me: number) {
       const p = await buttons(me, opts, "hub"); if (p === "_exit") { c.pc = n.end; sc.evidence(c.stage.evidence = ""); } else { c.hub.push(n.id + "." + p); c.pc = n.items.find((i) => i.id === p)!.at!; } save(); break; }
     case "puzzle": { save(); if (n.prompt) panel(n.prompt); const left = n.items.filter((i) => !c.hub.includes(n.id + "." + i.id)); if (c.hub.includes(n.id + ".done")) { c.pc = n.end; break; }
       const p = await buttons(me, left, "puzzle " + n.id), it = n.items.find((i) => i.id === p)!; sfx(it.ok ? "cord" : "bad"); c.hub.push(n.id + "." + p); if (it.ok) c.hub.push(n.id + ".done"); c.pc = it.at!; save(); break; }
-    case "battle": await battle(c, n.enemy as EnemyId, me); break;
+    case "battle": document.querySelectorAll(".chapter").forEach((e) => e.remove()); await battle(c, n.enemy as EnemyId, me); break;
     case "reward": await reward(c, n.slot, me); break;
     case "booth": await booth(c, me); break;
     case "finish": { if (!c.ended) { c.ended = true; gallery.runs.push({ ending: c.flags.ending, route: c.flags.route, disclose: c.flags.disclose, ms: c.playMs, turns: c.tally.turns, retries: c.retries, at: Date.now() }); unlock("endings", c.flags.ending); saveGallery(); save(); } run++; auto = skip = false; ending(c); throw new Stop(); }
