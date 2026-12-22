@@ -1,5 +1,5 @@
 # OTHERLINE — DEAD AIR, Chapter 0: production report
-**SPOILERS THROUGHOUT.** Version 1.0.0. Play the chapter before reading this.
+**SPOILERS THROUGHOUT.** Version 1.0.1. Play the chapter before reading this.
 
 Fuller sources: [design record](../../docs/DESIGN.md), [balance](../../docs/BALANCE.md), [raw simulation output](../../docs/balance-raw.txt), [complete branching script](SCRIPT.txt), [art inventory with briefs](../../content/art-manifest.json).
 
@@ -98,18 +98,20 @@ All generated art is Meta Muse Image 2 through Magnific, at a quoted and charged
 Main reasons for replacing: a peaked-cap badge that looked military, a card figure too close to an existing character, strangers on cards that should show Rei, two keys where the story depends on there being one, a missing staff gate, the wrong room for the erase scene.
 Cutting out, cropping and colour separation were done locally without generation. Interface, logo, evidence cards, music and effects are code.
 
-## 7. Tests on version 1.0.0
-Everything except the unit tests ran on the archive, unpacked in a new folder with networking off in the browser.
+## 7. Tests on version 1.0.1
+1.0.1 adds background art loading and a tab icon to 1.0.0. Story, rules, layout and art are unchanged, so the captures, recording, reload check and balance figures from 1.0.0 still apply.
+Playthroughs ran half on the unpacked archive with networking off, half on the public address without a login.
 
 | Check | Result |
 |---|---|
 | Automated tests (rules, story, tactics) | 36 of 36 pass |
-| Full playthroughs | All eight share/keep × route × ending combinations reach their ending with no errors; two in Firefox, the rest in Chromium |
+| Full playthroughs | All eight share/keep × route × ending combinations reach their ending with no errors; four in Firefox and four in Chromium |
 | Sizes | 1920×1080 and 1280×720, no card text overflow, no page scrolling |
 | Reload mid-fight | State restored exactly |
 | Double-click on Play or Record | Acts once |
 | Defeat and steadied retry | Works; the retry adds 8 steps, up to 30 |
 | Network | No web addresses in the game files except the SVG format name |
+| Slow connection (10 Mbit/s) | Before 1.0.1 pictures were late for 1.5 s in 45 s of play; now 0 |
 | Local server | Answers on 127.0.0.1 only |
 | Sound | Recorded from the game: average −21.5 dB, peak −4 dB, no clipping |
 

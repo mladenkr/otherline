@@ -1,9 +1,11 @@
 {
   "name": "otherline-dead-air",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.18" },
+  "engines": {
+    "node": ">=22.18"
+  },
   "description": "OTHERLINE — DEAD AIR. Chapter 0: The Fourth Ring.",
   "scripts": {
     "build": "node tools/build.mjs",

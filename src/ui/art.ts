@@ -19,7 +19,14 @@ function stand(name: string): string {
   else s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"><rect width="1600" height="900" fill="${a}"/><path d="M0 0h1600v380L900 470H0z" fill="${b}" opacity=".5"/><path d="M0 700l1600-120v320H0z" fill="#1b2036" opacity=".55"/><path d="M0 700l1600-120v26L0 740z" fill="${c}"/></svg>`;
   return "data:image/svg+xml," + encodeURIComponent(s);
 }
-const cache = new Map<string, Promise<void>>();
+const cache = new Map<string, Promise<void>>(), kept: HTMLImageElement[] = [];
 export function preload(...names: string[]): Promise<unknown> {
-  return Promise.all(names.filter(Boolean).map((n) => { const u = art(n); if (!cache.has(u)) cache.set(u, new Promise((r) => { const i = new Image(); i.onload = i.onerror = () => r(); i.src = u; })); return cache.get(u); }));
+  return Promise.all(names.filter(Boolean).map((n) => { const u = art(n); if (!cache.has(u)) cache.set(u, new Promise((r) => { const i = new Image(); kept.push(i); i.onload = i.onerror = () => r(); i.src = u; })); return cache.get(u); }));
+}
+let warmed = false;
+/** Fetches all art quietly from the title screen on, faces first, so nothing arrives late over a network. Four at a time leaves room for what the scene needs now. */
+export function warm() {
+  if (warmed) return; warmed = true; const rank = ["rei", "midori", "onodera", "toba", "bg", "card", "enemy", "cg"], r = (f: string) => rank.indexOf(f.split("_")[0]);
+  const q = [...__ART__].sort((a, b) => r(a) - r(b)).map((f) => f.replace(".webp", "")); const next = async (): Promise<void> => { const n = q.shift(); if (n) { await preload(n); return next(); } };
+  for (let i = 0; i < 4; i++) void next();
 }
