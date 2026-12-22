@@ -5,3 +5,5 @@ private/
 *.log
 .shots/
 __pycache__/
+owner-docs/
+.vercel/
