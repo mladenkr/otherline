@@ -1,0 +1,66 @@
+=== exchange
+@chapter Kisaragi Exchange · Sorting floor
+@bg exchange
+@music investigate
+@cast rei:left:neutral
+ex.010 N | It's green down here, like the inside of a bottle. Forty desks, forty handsets on hooks, and a wall of cords that nobody bothered to unplug.
+ex.020 M@radio:neutral | According to the plans it was called the Homeward Calling Service. The city opened it in 1987, after three people walked off Platform 04 in one winter.
+ex.030 R:neutral | Calling whom?
+ex.040 M@radio:neutral | Anyone still sitting there after the last train. Nobody listens to a chime, but they'd stop for a voice they knew. So the service kept calls from public phones, and when you didn't go home, it rang you up as your mother.
+ex.050 R:tired | That's horrible.
+ex.060 M@radio:worried | It worked. Eleven people that first year. I've got the thank-you letters here.
+@cast rei:left:hurt
+ex.070 N | Desk seven has a mug with a toothbrush in it, and four pencil strokes on the edge of the blotter. They're small and neat, like someone counting.
+ex.080 N | Haru had a night job with the city that autumn. He told me he was sorting the post.
+ex.090 M@radio:neutral | The board in front of you. If you plug into the line that called us, I can see where it was filed. There should be cards.
+:puzzle cords
+ex.200 N | Three lines are still warm. Which one rang Platform 04?
+* a | KIOSK, PLATFORM 02 — "Rings twice. Caller asks for change." | no
+ex.210 R:neutral | Twice. That isn't how it rang.
+* b | LOBBY, SAKURADAI HEIGHTS — "Rings four times, hangs up. Coin returned." | yes
+ex.220 R:hurt | That's our building. That's the box downstairs.
+* c | TIME SIGNAL — "Rings until answered." | no
+ex.230 R:neutral | It stopped by itself. This one never stops.
+:endpuzzle
+ex.300 N | The cord goes in with a click I can feel in my teeth. All along the wall, forty handsets lift off their hooks.
+@sfx choir
+@music dread
+@bg exchange_choir
+@cast rei:left:shock
+ex.310 S@line | Come home. — It's getting cold. — I'm not angry. — Are you there? — Come home, come home.
+ex.320 N | There's an open cable shaft behind the board, and my left foot is already moving toward it.
+ex.330 M@radio:worried | They jumped when you plugged in! Rei, they can hear your machine. Every time there's a tape loaded, another one joins in!
+ex.340 R:determined | Then I'll only say what I have to.
+:battle choir
+@bg exchange
+@music investigate
+@cast rei:left:tired
+ex.400 N | The handsets drop, one after another, until they're only plastic. A drawer has slid open under desk seven.
+:hub drawer need=card,slip exit="That's enough."
+* card | Read the index card
+@evidence card
+ex.410 N | KUROSE. CALLER: H. CALLED: R. FOUR RINGS. ANSWERED: NO. CASE OPEN.
+ex.420 R:hurt | November '92. We'd had a fight. It rang four times and I lay there and let it.
+ex.430 M@radio:warm | You were twenty-one.
+ex.440 R:hurt | It was raining.
+* slip | Read the suspension slip
+@evidence slip
+ex.450 N | RELIEF TRAIN, FOR THOSE WHO DO NOT GO HOME. CERTIFIED ON CARRYING ONE FARE. TRIAL RUN: THE NIGHT BEFORE SERVICE STARTS.
+ex.460 N | SUSPENDED UNTIL 99.09.09. Under "Remarks", in handwriting I'd know anywhere: "Attach message. Play it to whoever picks up, if this thing ever runs again. H. Kurose."
+:endhub
+? infer
+ex.500 N | So the date on my tape is…
+* a | …the day he recorded it. | 
+* b | …the day it was being held for. | 
+:if infer=b
+ex.510 R:determined | It isn't when he said it. It's when it was due. He typed "never", and stapled a message to it.
+:else
+ex.520 R:neutral | No. The slip's from '92, and the message was already with it. He typed "never", and stapled a message to it. It's when it was due.
+:end
+ex.530 M@radio:worried | And tonight I taught four hundred machines that Thursday is a real day.
+ex.540 M@radio:hurt | Rei, that was me. I did that. There was a list of suspended jobs, and I read the document that said they were safe.
+ex.550 R:warm | You didn't build it.
+ex.560 M@radio:neutral | No. I only woke it up. Come back. I'm coming down to the booth, and I'm bringing the coffee.
+@set evidence=exchange
+:reward 2
+:goto booth

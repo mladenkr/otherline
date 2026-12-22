@@ -1,0 +1,99 @@
+=== booth
+@chapter Platform 04 · The attendant's booth · 00:58
+@bg booth
+@music booth
+@cast midori:left:warm rei:center:tired toba:right:neutral
+bo.010 M:warm | Mr. Onodera is asleep under my good blanket. Here. It's from the machine, so it's technically stolen.
+bo.020 N | She's brought the tin. It's sitting on the desk between the cups, with its lid taped down.
+bo.030 R:neutral | Why have you brought the tin?
+bo.040 M:hurt | Because I didn't want you to find it on my desk. I've taken the transfer. Sapporo, from the first of the month. I've been meaning to say so since about July.
+bo.050 R:hurt | July.
+bo.060 M:worried | I made a list of good moments. This wasn't on it.
+bo.070 R:wry | You could've left me the tin.
+bo.080 M:warm | I am leaving you the tin, you idiot. That's what I'm doing.
+bo.090 T:warm | It's very good coffee.
+bo.100 N | It's terrible coffee. I drink all of it.
+@cast midori:left:neutral rei:center:neutral toba:right:grave
+:if evidence=exchange
+bo.200 R:neutral | It needs one fare. My brother found that out in '92 and typed "never" in the box, and it held for seven years.
+bo.210 M:neutral | And if it carries nobody tonight, it lapses. If it carries one person, it starts on Thursday, on all thirty-one platforms.
+bo.220 R:neutral | He left a message for whoever picked up. Don't let her board. The one with the key.
+:else
+bo.250 R:neutral | It needs one fare. In '92 it took a man called Sudo and wrote "arrived". Nobody's seen him since.
+bo.260 M:neutral | If it carries nobody tonight, it lapses. If it carries one person, it starts on Thursday, on all thirty-one platforms.
+bo.270 R:neutral | And there's a message clipped to the order. Don't let her board. The one with the key.
+:end
+:if disclose=share
+bo.300 T:grave | I said I'd like to be sure. I'm sure now, and I'm sorry. The phones have been asking for a Kurose for nine nights. I came here to find him and keep him off the platform.
+bo.310 T:grave | It never occurred to me that I was looking for a woman. Miss Kurose, what is that round your neck?
+@cg key_reveal
+bo.320 N | It's a key.
+bo.330 N | He wasn't warning me about somebody. He was warning somebody about me.
+@cg off
+@cast midori:left:worried rei:center:hurt toba:right:hurt
+bo.340 R:hurt | You knew on the platform.
+bo.350 T:hurt | I guessed. Last winter I told a woman whose voice it was on the line. She thanked me, and then she walked toward it. I'm not quick to say these things any more.
+bo.360 T:warm | Since we're being honest. On Thursdays I ring a box in Ueno, and my father tells me that dinner's at seven. He died in 1981. I know just what it is, and I've never missed a week.
+bo.370 R:warm | What does he make?
+bo.380 T:warm | He never says. I've always supposed it was mackerel.
+bo.390 T:neutral | I bought a ticket for tonight. One fare is one fare, and I thought it might as well be mine. I'd rather hand it to him and stay out here, if you'll have me.
+:else
+bo.400 T:grave | A key. How curious.
+@cast midori:left:neutral rei:center:shock toba:right:grave
+bo.410 N | He isn't looking at me. He's very carefully not looking at me. There's a cord round my neck, and he's looking at the kettle.
+@cg key_reveal
+bo.420 N | Oh.
+bo.430 N | He wasn't warning me about somebody. He was warning somebody about me.
+@cg off
+@cast midori:left:worried rei:center:determined toba:right:hurt
+bo.440 R:determined | It isn't a line fault, Mr. Toba. It's my brother, and it's about me. You read my name an hour ago. What do you know?
+bo.450 T:hurt | That the phones have been asking for a Kurose for nine nights. And that the last person I told such a thing thanked me, and walked toward it.
+bo.460 R:hurt | You could have said.
+bo.470 T:neutral | You could have, too.
+bo.480 N | It's fair, and neither of us enjoys it. But nobody's played that tape since it came off the wire, and it's still sitting in the machine, as clean as he left it.
+:end
+bo.500 M:worried | Then you leave. Now, with me, up the stairs. I'll put my coat over your head.
+bo.510 R:determined | Nineteen phones, Midori. It's got my number. If I run, it tries again on Thursday, with thirty-one platforms to do it on. Tonight it's only got the one door.
+bo.520 M:neutral | …All right. Then I want the panel by the doors open, and I want you on the end of it, and I want it noted that I objected.
+bo.530 R:warm | Noted.
+:if disclose=share
+bo.540 T:neutral | He'll ask for tickets at the second bell. I'll see to that one.
+:else
+bo.550 T:neutral | He speaks first. They always do. If you've something to say before that, have it ready.
+:end
+bo.560 M:neutral | Fifteen minutes. Do something useful with them. That includes sitting down.
+:booth
+:goto arrival
+
+=== arrival
+@chapter 25:16
+@bg platform_quiet
+@music none
+@cast midori:left:worried rei:center:neutral toba:right:grave
+ar.010 N | One minute. The platform's so quiet that I can hear the clock deciding.
+@sfx rumble
+@wait 900
+@bg platform_train
+@cg arrival
+@sfx train
+@music arrival
+ar.020 N | It comes in warm. After an hour of dark, that's what I notice first: orange light all along the platform, straps swinging, seats that look as if someone's just got up.
+ar.030 N | And everybody I've ever waited for could be behind that glass.
+@cg off
+@cast rei:left:shock conductor:right:neutral
+ar.040 C@pa | Good evening. This is the relief train, for those who have not gone home. Kurose, Rei. One passenger, reserved.
+ar.050 N | There's a cap and a coat and two white gloves. Between them there's only the place where the loudspeakers overlap.
+ar.060 R:determined | Who's driving this?
+ar.070 C@pa | "Who's driving this?"
+ar.080 N | It's my voice, to the breath.
+ar.090 M:worried | He's sending you back down the line! It's only ever the last thing you did. He hasn't got anything else of yours!
+ar.100 T:grave | Then mind what you finish on.
+ar.110 R:neutral | And if it's on a tape?
+ar.120 N | I press RECORD and say nothing out loud. The white gloves wait. He didn't hear a thing.
+ar.130 C@pa | At the fourth bell the doors will close. It is cold out there, Miss Kurose. Your brother rang four times. Will you let him stand there again?
+@cast rei:left:hurt conductor:right:neutral
+ar.140 N | My foot is over the yellow line. I don't remember moving it.
+@cast rei:left:determined conductor:right:neutral
+ar.150 R:determined | You need one fare, and it's me, and you've got four bells to get it. I've got a screwdriver.
+:battle conductor
+:goto after

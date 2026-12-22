@@ -1,0 +1,137 @@
+=== after
+@bg platform_train_leaving
+@music none
+@sfx doors
+@cast midori:left:worried rei:center:tired toba:right:neutral
+en.010 N | The doors close with nobody between them. The train stands there a moment, as if it's checking its pockets. Then it goes, lit up and empty, and takes the warm with it.
+@sfx trainaway
+@bg platform_quiet
+en.020 M:neutral | Trial run, fares carried: none. Status: lapsed. I'm going to read that out again, because I liked it. Lapsed.
+:if route=crossing
+en.030 N | On the far track something small shakes itself, and trots off after the tail lamp. It'd waited long enough to be let on.
+:end
+@time 01:18
+@cast midori:left:neutral rei:center:neutral toba:right:neutral
+en.040 N | The receiver's still hanging off its hook where I dropped it an hour ago. There's a voice in it, halfway through a sentence.
+:act Pick it up
+@sfx pickup
+@music motif
+@evidence tape2
+@cg haru_desk
+en.100 H@line | —think it's about that night. It isn't. Tell her that, okay? That last night, the four rings. That wasn't me.
+en.110 H@line | I was at work. I was sitting right here. It'd listened to us for years, and it had learned our ring, and it rang her. And she stayed in bed.
+en.120 H@line | I've never been so glad of anything in my life. So if she's there, if you've got her there, tell her. She did it right. She did it exactly right.
+en.130 H@line | Okay. Okay. That's everything.
+@cg off
+@cast midori:left:hurt rei:center:hurt toba:right:hurt
+en.140 N | Seven years I've been lying in that bed, listening to it ring.
+@wait 1200
+en.150 R:hurt | He said "okay" twice.
+en.160 M:warm | I heard.
+@cast midori:left:neutral rei:center:tired toba:right:grave
+@music booth
+en.200 M:neutral | I'm sorry. There's a clock on this. His message is on the booth reel, with every open call this station ever kept. Two hundred and twelve of them. The batteries have got one pass left in them.
+en.210 M:neutral | We can feed that reel to the line. All thirty-one platforms hear Haru say don't board. Tonight there are people walking toward phones all over the city, and they'd stop, and they'd know why.
+en.220 T:grave | And the city keeps the voices. His too, now that it's heard him.
+en.230 M:neutral | Or we run it past your recorder with nothing on the line, and it records nothing, over everything. Nobody's ever called with those voices again.
+en.240 M:worried | But nobody's told, either. And some of those calls are the last thing somebody has.
+en.250 R:neutral | Even my tape.
+en.260 T:grave | If it's his voice, it can be used. All of them would have to mean all of them.
+? final
+en.300 N | One reel, one pass. Broadcast or erase?
+* broadcast | Broadcast the warning. | People will know. The voices stay on file, and Haru's belongs to everyone.
+* erase | Erase the reel. | Nobody can be called again. 212 last recordings are gone, and his is one of them.
+:if final=broadcast
+:goto broadcast
+:else
+:goto erase
+:end
+
+=== broadcast
+@bg booth
+@cast midori:left:neutral rei:center:determined toba:right:neutral
+@sfx reel
+br.010 M:neutral | Send line's open. It's yours.
+@music broadcast
+@cg city_listens
+br.020 H@pa | —don't let her board. Whatever it says to her—
+br.030 N | It goes out over thirty-one platforms, and it gets to people I'll never meet. A woman in Ueno with one shoe on. Two boys on the stairs at Shinagawa. He's embarrassed in front of all of them.
+br.040 N | They stop. They look round. They look, Midori says later, like people who've been woken up by a friend.
+@cg off
+@sfx phones
+@cast midori:left:shock rei:center:tired toba:right:neutral
+br.050 M:shock | The board's lit up. The whole board. They're calling in.
+br.060 M:neutral | Control room. Yes. Yes, I heard him too. No, madam, I don't think that was your son. Tell me what yours sounds like. Start wherever you want.
+br.070 N | She pulls the pad toward her and writes down a name. Then she writes another. Around the ninth, she takes her coat off.
+br.080 M:warm | Sapporo can have me on the fifteenth.
+:if disclose=share
+br.100 T:warm | It's Wednesday now. I suppose he'll be there tomorrow at seven, as usual. I may tell him about this. He won't answer, but he's a good listener.
+:else
+br.110 T:warm | I ring a box in Ueno on Thursdays. My father's on it. I ought to have told you that when you told me about your line fault.
+br.120 R:warm | You're telling me now.
+:end
+br.130 N | By two o'clock forty-three people have rung to say they know that kind of voice. By three, strangers are doing impressions of my brother. I'll have to share him.
+@set ending=broadcast
+:goto coin
+
+=== erase
+@bg booth
+@cast midori:left:neutral rei:center:hurt toba:right:grave
+er.010 N | I take the cassette out of the KASANE. It weighs nothing. I put it on top of the reel, where it'll go through with the rest.
+er.020 M:worried | You could keep a copy. Nobody here would say a word.
+er.030 R:hurt | It'd be the only one left, and it'd be calling me.
+@sfx reel
+@music none
+@cg reel_erase
+er.040 N | I press RECORD, and nobody says anything.
+@wait 1500
+er.050 N | It takes eleven minutes to put silence over two hundred and twelve people. We stand up for it. Nobody suggests it. We just find that we're standing.
+@cg off
+@music erase
+@sfx hooks
+@cast midori:left:neutral rei:center:tired toba:right:hurt
+er.060 N | All down the platform, the phones stop humming. I hadn't noticed I could still hear them.
+er.070 M:neutral | There are people out there who've just stopped in the street. They won't ever know why they went out.
+er.080 R:tired | They'll go home, though.
+:if disclose=share
+er.100 T:hurt | Well. I shall have to find something to do on Thursdays.
+er.110 R:warm | There's a place by the exchange that does mackerel.
+er.120 T:warm | At seven?
+er.130 R:warm | At seven.
+:else
+er.150 T:hurt | There was a box in Ueno. On Thursdays my father would tell me that dinner was at seven. I ought to have mentioned it.
+er.160 R:shock | Toba. You should have said. I'd have…
+er.170 T:neutral | You'd have hesitated. That's why I didn't.
+:end
+er.180 M:warm | I'll write the report. "Fault cleared." I'll find somebody in Sapporo who wants to know what that means.
+@set ending=erase
+:goto coin
+
+=== coin
+@chapter Platform 04 · 05:02
+@bg platform_dawn
+@music none
+@cast rei:left:tired
+co.010 N | The first train's in ten minutes. Midori has gone to wake Mr. Onodera. Toba has gone round untying his string, because people will need the phones.
+co.020 N | I finish the list. Eleven phones, two clocks.
+:if ending=broadcast
+co.030 N | Four rings. I used to think it was somebody asking to be let in. It turns out it was somebody trying to get me out, and I'd stayed where I was, and that was right.
+co.040 N | If it rings like that again I'll know to let it.
+:else
+co.050 N | Four rings. I used to think it was somebody asking to be let in. It turns out it was somebody trying to get me out, and I'd stayed where I was, and that was right.
+co.060 N | Nothing's ever going to ring like that again. I made sure of it.
+:end
+@ring4
+@cast rei:left:shock
+co.100 N | One. Two. Three. Four.
+co.110 N | I don't pick it up. I stand there with my hand flat on the top of the box, and I let it stop.
+@sfx coin
+co.120 N | And then, because nobody answered, the phone gives the caller their coin back.
+:act Check the coin return
+@music motif
+@cg coin_key
+co.200 N | It isn't a coin.
+co.210 N | It's our key. The same teeth, the same crooked shoulder. But mine's on its cord, worn smooth, and this one's new. The edges are still sharp.
+co.220 N | Voices come down the line. That's all that ever does. A voice can't cut a key.
+co.230 N | Somebody was standing here tonight, with hands.
+:finish

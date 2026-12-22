@@ -1,0 +1,67 @@
+=== crossing
+@chapter Crossing Nine · The low road
+@bg crossing
+@music investigate
+@cast rei:left:neutral
+cr.010 N | The typhoon left the low road under a foot of water. The barriers are down and the bell's going, and there's nothing on the line in either direction.
+cr.020 M@radio:neutral | Signal box is on your right. The key's under the third flowerpot. It's in the official procedure.
+cr.030 N | Inside there's a chair, a kettle, and a track diagram the size of a door. One lamp is creeping along it.
+cr.040 R:neutral | Something's moving. It hasn't got a train number. It's just got a tag.
+cr.050 M@radio:neutral | There was a relief train once. The city used to ring people who stayed on the platform after hours, using voices they knew, to get them home. The train was for the ones who still wouldn't go.
+cr.060 R:neutral | They sent a train to fetch them.
+cr.070 M@radio:neutral | They ran one trial, in November '92. Then somebody suspended it, and there's nothing else in the file. I don't like it when there's nothing else in the file.
+cr.080 M@radio:neutral | If you open its relay, the bell will stop and you can get across to the log.
+:puzzle lamps
+cr.200 N | Three relays, three tags. Which train is it?
+* a | UP MAIN — "Last service 00:04. Clear." | no
+cr.210 R:neutral | That one went home before we did.
+* b | RELIEF — "Suspended until 99.09.09." | yes
+cr.220 R:determined | The same nines as the speaker on the platform. It's the one that was never supposed to move.
+* c | DOWN MAIN — "Track flooded. Closed to 05:00." | no
+cr.230 R:neutral | Nothing's coming that way without a boat.
+:endpuzzle
+@sfx breaker
+cr.300 N | The bell stops. In the quiet, something shakes the water off its coat.
+@bg crossing_hound
+@music dread
+@cast rei:left:shock
+cr.310 N | When I was at school there was a dog that sat at this crossing every evening. People brought it rice. It was waiting for a man who took a train.
+cr.320 N | It looks like someone built that dog again out of broken signal lamps, and it's between me and the way back, and I'm standing on the rails.
+cr.330 M@radio:worried | Rei, the line you're standing on is live! And whatever that is, it's reaching the speakers before you do. By the time you've moved, it's already there!
+cr.340 R:determined | Then I'll have to move before it does.
+:battle hound
+@bg crossing
+@music investigate
+@cast rei:left:tired
+cr.400 N | The lamps go out one at a time. What's left in the water is a leather collar and a lot of coloured glass. I put the collar on the signal box step, where it can see the road.
+:hub log need=trip,rules exit="That's enough."
+* trip | Read the trip log
+@evidence log
+cr.410 N | TRIAL ONE, NOVEMBER 1992. FARE: SUDO, K. BOARDED 25:17. STATUS: ARRIVED. The box for "destination" is empty.
+cr.420 R:shock | He got on, so it wrote down that he arrived. It never checked where.
+cr.430 M@radio:worried | There's a missing persons notice for a Mr. Sudo. He had a dog.
+cr.440 N | TRIAL TWO, TONIGHT. FARE: KUROSE. RESERVED.
+cr.450 R:hurt | They've got Haru's name down.
+cr.460 M@radio:neutral | It only says "Kurose", Rei.
+* rules | Read the service rules
+@evidence rules
+cr.470 N | TRIAL RUN THE NIGHT BEFORE SERVICE STARTS. IF ONE FARE IS CARRIED, CERTIFY, AND BEGIN ON ALL 31 PLATFORMS. IF NONE, LAPSE.
+cr.480 N | And clipped behind it: SUSPENDED UNTIL 99.09.09. ATTACH MESSAGE. PLAY TO WHOEVER ANSWERS, IF THIS EVER RUNS. NIGHT SORTING DESK.
+cr.490 N | Haru had a night job with the city that autumn. He told me he was sorting the post.
+:endhub
+? infer
+cr.500 N | So the date on my tape is…
+* a | …the day he recorded it. | 
+* b | …the day it was being held for. | 
+:if infer=b
+cr.510 R:determined | It isn't when he said it. It's when it was due. He typed "never", and clipped a message to it.
+:else
+cr.520 R:neutral | No. The clip's rusted right through the paper. That message has been waiting since '92. He typed "never", and it's when it was due.
+:end
+cr.530 M@radio:worried | And tonight I taught four hundred machines that Thursday is a real day.
+cr.540 M@radio:hurt | Rei, that was me. I did that. There was a list of suspended jobs, and I read the document that said they were safe.
+cr.550 R:warm | You didn't build it.
+cr.560 M@radio:neutral | No. I only woke it up. Come back. I'm coming down to the booth, and I'm bringing the coffee.
+@set evidence=crossing
+:reward 2
+:goto booth

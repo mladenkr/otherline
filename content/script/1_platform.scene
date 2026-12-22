@@ -1,0 +1,184 @@
+=== opening
+@chapter Platform 04 · 7 September 1999, a little after midnight
+@bg platform_quiet
+@music station
+@cast rei:left:neutral midori:right:wry
+op.010 N | The last train left nine minutes ago. Platform 04 belongs to us now, and to whatever's broken.
+op.020 M:wry | Eleven phones, two clocks, one drunk man on a bench. That's the list. I'm counting him as equipment.
+op.030 R:neutral | What's wrong with him?
+op.040 M:neutral | He's asleep. If he's still here at one o'clock, he's your department.
+op.050 R:wry | And you'll be upstairs in the warm.
+op.060 M:wry | I'll be upstairs teaching four hundred machines that the year 2000 isn't 1900. In the middle of a week, after a typhoon, because somebody in Planning likes Tuesdays.
+op.070 M:warm | Go on, then. Do the phone. House rules.
+:hub phone need=coin exit="Hang up. It's a good phone."
+* coin | Check the coin return
+op.100 N | Coin return first, always. The city keeps the phones, but whatever people forget in them is ours.
+@sfx coin
+op.110 R:wry | Ten yen.
+op.120 M:warm | Into the tin. That's four thousand one hundred and sixty since April. By spring we could buy our own coffee machine.
+op.130 R:warm | You said that last spring.
+op.140 M:neutral | Did I? Well. Somebody could.
+* ring | Test the bell
+@sfx ring1
+@wait 700
+@sfx ring1
+@wait 700
+@sfx ring1
+op.200 M:neutral | You always give it three. The manual says four.
+op.210 R:neutral | Four's taken.
+@cg memory_key
+op.220 N | One key between two children. Whoever got home second rang the flat from the box downstairs, let it go four times, and hung up. Four meant: come down and let me in.
+op.230 N | If nobody picks up, the phone gives you your coin back. We were poor, and we were very clever.
+@cg off
+op.240 M:warm | Your brother.
+op.250 R:tired | Haru. It'll be seven years in November.
+op.260 N | The building came down in '95. I still carry the key. It's never been heavy enough to throw away.
+* tag | Read the tag on the loudspeaker
+op.300 N | There's a paper tag wired to the old loudspeaker over the phone. The ink's gone brown.
+@evidence tag
+op.310 R:neutral | "Speaker group four. Relief service. Suspended until 99.09.09." That's Thursday.
+op.320 M:wry | That's never. Old systems wouldn't take a blank in the date box, so programmers typed nines. It was how you said "don't ask".
+op.330 R:wry | Did anyone tell Thursday?
+op.340 M:neutral | That's more or less what I'm doing upstairs.
+:endhub
+op.400 M:neutral | Right. I'm going up. Radio on, please, and not in your bag this time.
+op.410 R:neutral | It was one time.
+op.420 M:warm | It was a very long hour, Rei.
+@cast rei:left:neutral
+@sfx steps
+op.430 N | I leave my recorder clipped to the line while I pack up. It's a KASANE, older than most of the trainees. It'll catch a click or a crackle I'd miss.
+:goto call
+
+=== call
+@music none
+@time 00:17
+@wait 600
+@ring4
+ca.010 N | Four.
+ca.020 N | Not three. Not the five or six you get from a wrong number. Four, and then it stops, like somebody who knows exactly what they're doing.
+@cast rei:left:shock
+ca.030 M@radio:neutral | Was that yours? I've got nothing dialled in on that line. I've got nothing on that line at all.
+:act Lift the receiver
+@sfx pickup
+@evidence tape
+ca.100 H@line | —is it on? Okay. Okay. If you're hearing this then you picked up, so thank you, and please just listen.
+ca.110 H@line | Don't let her board. She'll have the key with her. The one with the key, don't let her on, whatever it says to her. She'll think—
+@sfx cutoff
+@cast rei:left:hurt
+ca.120 N | He says "okay" twice when he's embarrassed. He always did.
+ca.130 M@radio:worried | Rei? Who was that?
+ca.140 R:hurt | That was Haru.
+ca.150 M@radio:worried | …All right. Is it a recording? Tell me what the machine says.
+:hub tapecheck need=stamp exit="Take the headphones off."
+* again | Play it again
+ca.200 H@tape | —Don't let her board. She'll have the key with her. The one with the key, don't let her on—
+ca.210 N | A room behind him. Fluorescent hum, and other people talking a long way off. Not a street. He was indoors.
+* stamp | Read the stamp off the line
+ca.300 N | The recorder prints whatever date comes down the wire with a call. Mine says 99.09.09, 00:17.
+ca.310 R:shock | It's stamped tomorrow.
+ca.320 M@radio:neutral | Then it's a clock fault. I've been rewriting dates since ten o'clock. Something hiccupped.
+ca.330 N | That's sensible. Midori is nearly always sensible.
+:endhub
+ca.400 R:neutral | He wants me to stop somebody getting on a train. A woman with a key.
+ca.410 M@radio:neutral | There aren't any trains.
+@bg platform_gate
+@sfx gate
+@music dread
+@show onodera:right:asleep
+ca.420 N | At the end of the platform, the old staff gate lights up. Nobody's used it since before I worked here.
+ca.430 S@pa | Thank you for answering. One passenger. Tickets, please.
+ca.440 N | It's not one voice. It's a word from a schoolgirl, a word from an old man, a word from someone with a cold. Cut together, all perfectly friendly.
+ca.450 O | …Coming. I'm coming, dear. Don't start without me.
+@cast rei:left:determined onodera:right:asleep
+ca.460 N | The man from the bench is on his feet with his eyes shut, and he's walking toward the edge.
+ca.470 R:determined | Sir. Sir! Midori, I pick up a phone and the gate wakes up. It thinks I've said yes.
+ca.480 M@radio:worried | I can see it from here. It's polling. Every few seconds it asks the line who's there, and it believes whatever comes back.
+ca.490 R:determined | Whatever comes back? It can't tell a voice from a tape?
+ca.500 M@radio:neutral | It's from 1987, Rei. It can't tell a voice from a kettle.
+ca.510 N | So anything I say, it hears now. Anything I record, it hears the next time it asks.
+ca.520 N | I get a fistful of his sleeve, and brace.
+:battle ticket
+:goto aftermath
+
+=== aftermath
+@bg platform_gate_dead
+@music investigate
+@cast rei:left:tired onodera:right:awake
+af.010 N | The gate coughs once and dies with its little steel jaw open. A real paper ticket drops out of it.
+af.020 O | I beg your pardon. Was I…? My wife was calling. She said dinner was on the table.
+af.030 R:neutral | Where is your wife, sir?
+af.040 O | Asleep, I should think. We've been divorced since 1989. She rang me from a phone box once, and I let it ring.
+af.050 M@radio:warm | Send him up to me. I've got a blanket and a kettle. I can also tell them apart.
+@cast rei:left:neutral
+@evidence ticket
+af.060 N | The ticket says RELIEF SERVICE. TRIAL RUN. TONIGHT, 25:17. ONE PASSENGER, RESERVED.
+af.070 R:neutral | Twenty-five seventeen. Railway time. The day isn't over until the trains are.
+af.080 M@radio:worried | Seventeen minutes past one. That's under an hour. I'm ringing the police.
+af.090 M@radio:neutral | And I'm cutting the platform supply. In that order. Mind your eyes.
+@sfx breaker
+@fx dark
+af.100 N | Every light on the platform goes out. Every phone on the platform goes on humming.
+af.110 R:tired | Forty-eight volts. The exchange has its own batteries. You can black out the whole city and the phones still work.
+af.120 M@radio:neutral | I know. I wrote the leaflet. I was hoping. And the police say forty minutes, if the low road's drained.
+af.130 R:neutral | I could just go home.
+af.140 M@radio:worried | How many public phones between here and your flat?
+af.150 N | I walk it in my head. Nineteen.
+@fx lamp
+@sfx cord
+@cast rei:left:shock toba:right:neutral
+af.200 N | Somebody's at the far phone. He's tying the hook down with red cord, neatly, the way you'd do up a parcel. Then he does the next one.
+af.210 T:neutral | Good evening. Forgive the liberty. How many times did it ring?
+af.220 R:determined | This is a closed platform.
+af.230 T:neutral | It is, isn't it? And yet. Reiji Toba. I see to things like this, when I hear about them in time.
+af.240 R:neutral | Rei.
+af.250 T:warm | Then I had better be Toba, or we'll both turn round every time.
+@cast rei:left:neutral toba:right:grave
+af.260 N | He's smiling, until he reads the name stitched on my vest. KUROSE. Then he looks at the next phone and ties that one down very carefully.
+af.270 T:grave | They're old calls. Somebody rang, and nobody came to the phone. The city kept the voice and it's been trying the number ever since. People do follow them.
+af.280 R:neutral | And you go round with string.
+af.290 T:neutral | You were recording. I'd like that tape, please. A voice they've used once is a voice they'll use again.
+af.300 R:determined | No.
+af.310 T:grave | May I ask whose it is?
+af.320 N | He asks as though he'd be sorry to hear the answer.
+? disclose
+af.400 N | The recorder's warm against my ribs. Do I let him hear it?
+* share | Play him the tape. | He may know what it means. He'll also know what I know.
+* keep | "It's just a line fault." | It stays unplayed, and it stays mine.
+:if disclose=share
+@cast rei:left:hurt toba:right:grave
+af.500 H@tape | —The one with the key, don't let her on, whatever it says to her. She'll think—
+af.510 R:hurt | My brother. He's been missing since '92.
+af.520 T:grave | He's trying to keep somebody off. I've listened to these for eleven years, and I've never heard one do that.
+af.530 N | He's looking at the key on the cord round my neck. Then he sees me see it.
+af.540 T:neutral | I was going to ask you to burn it. I withdraw the request.
+af.550 R:neutral | You've thought of something.
+af.560 T:grave | I have. I'd like to be sure of it before I say it. I once told someone the truth on a platform, and I was in too much of a hurry.
+:else
+@cast rei:left:neutral toba:right:neutral
+af.600 R:neutral | It's just a line fault. I'm a technician. I record faults.
+af.610 T:neutral | Of course.
+af.620 N | He doesn't believe me, and he's too polite to say so. I don't like how much better that makes me feel.
+af.630 T:grave | Then only this. If one of them uses your name, Miss Kurose, you needn't be brave about it. Just put it down.
+af.640 R:neutral | I didn't tell you my surname.
+af.650 T:neutral | It's on your vest.
+af.660 N | It is. He'd still gone grey when he read it.
+:end
+af.700 T:neutral | I'll stay with the phones. I've plenty of string.
+:reward 1
+:goto fork
+
+=== fork
+@bg platform_gate_dead
+@cast rei:left:determined
+fk.010 M@radio:neutral | I have two threads and time to pull one. First: that call came in on a trunk from the old sorting floor, two levels under me. It's been sealed since '92.
+fk.020 M@radio:neutral | Second: something has just asked for the track at Crossing Nine. There's a signal box there, and signal boxes write everything down.
+fk.030 R:neutral | Follow the voice or follow the train.
+? route
+fk.040 M@radio:worried | I can walk you to either one. I can't walk you to both.
+* exchange | The sorting floor. Follow the voice. | Many small calls, and they listen. A quiet machine is safer there.
+* crossing | Crossing Nine. Follow the train. | One big thing, and it's faster than I am. I'll have to be ready early.
+:if route=exchange
+:goto exchange
+:else
+:goto crossing
+:end

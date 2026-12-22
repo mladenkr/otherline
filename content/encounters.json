@@ -1,0 +1,34 @@
+{
+ "rules":{"steps":30,"moves":3,"draw":5,"handLimit":8,"hissMax":2,"howlSteps":4,"howlReset":0},
+ "starter":["isolate","isolate","isolate","isolate","hold","hold","hold","tone","patch","key"],
+ "rewardPool":["coin","cross","splice","ground","deadair","loop","clear"],
+ "recover":{"ticket":8,"choir":10,"hound":10},
+ "booth":{"sitSteps":8},
+ "enemies":{
+  "ticket":{"name":"Ticket Punch","signal":36,"rule":"Shows its PUNCH a turn ahead. Record against NEXT.",
+   "cycle":[
+    {"id":"clip","name":"Clip","hits":1,"n":6},
+    {"id":"clipclip","name":"Clip, clip","hits":2,"n":4},
+    {"id":"punch","name":"PUNCH","hits":1,"n":15},
+    {"id":"wait","name":"Next, please","hits":1,"n":3}]},
+  "choir":{"name":"Choir of Receivers","signal":52,"voices":3,"minVoices":2,"maxVoices":5,
+   "rule":"It listens. End a turn with a tape loaded: +1 voice. Empty: -1 voice.",
+   "cycle":[
+    {"id":"verse","name":"Verse","hits":"voices","n":4},
+    {"id":"round","name":"Round","hits":"voices","n":3},
+    {"id":"chorus","name":"CHORUS","hits":"voices","n":6}]},
+  "hound":{"name":"Glass Hound","signal":50,
+   "rule":"It outruns you. On a LUNGE, Brace you play now counts half. Taped Brace counts full.",
+   "cycle":[
+    {"id":"circle","name":"Circle","hits":1,"n":7},
+    {"id":"snap","name":"Snap","hits":2,"n":5},
+    {"id":"lunge","name":"LUNGE","hits":1,"n":19,"lunge":true}]},
+  "conductor":{"name":"The Last Conductor","signal":84,"repeat":5,
+   "rule":"He repeats your last PLAYED card. A Cut: extra call of 5. A Brace: he regains 5. Tapes are silent.",
+   "cycle":[
+    {"id":"roll","name":"Roll Call","hits":2,"n":4},
+    {"id":"tickets","name":"Tickets","hits":1,"n":12},
+    {"id":"roll2","name":"Roll Call","hits":3,"n":4},
+    {"id":"aboard","name":"ALL ABOARD","hits":1,"n":22}]}
+ }
+}
