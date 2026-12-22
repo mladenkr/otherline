@@ -1,0 +1,6 @@
+/** Which turn does a planning player see most often? node tools/repeat.ts [seeds] */
+import { CARD, newBattle, STARTER, type EnemyId } from "../src/engine/combat.ts"; import { fight } from "../src/engine/bot.ts";
+const N = Number(process.argv[2] ?? 150); const extra: Record<string, string[]> = { ticket: [], choir: ["clear"], hound: ["clear"], conductor: ["clear", "loop"] };
+for (const e of Object.keys(extra) as EnemyId[]) { const c = new Map<string, number>(); let turns = 0, basic = 0;
+  for (let s = 1; s <= N; s++) { let sig: string[] = []; fight(newBattle(e, [...STARTER, ...extra[e]] as any, 30, s).s, "aware", (a: any, x: any) => { if (a.t !== "end") { const k = x.hand.find((h: any) => h.uid === a.uid)?.id; if (k) sig.push((a.t === "record" ? "tape " : "") + CARD[k as keyof typeof CARD].name); return; } turns++; if (sig.every((n) => /Isolate|Hold the Rail/.test(n))) basic++; const k = sig.slice().sort().join(" + ") || "(nothing)"; c.set(k, (c.get(k) ?? 0) + 1); sig = []; }); }
+  console.log(e.padEnd(10), `turns ${turns}, only starter cut/brace ${(100 * basic / turns).toFixed(0)}%, distinct ${c.size};`, [...c].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, n]) => `${k} ${(100 * n / turns).toFixed(0)}%`).join(" | ")); }

@@ -1,0 +1,5 @@
+/** Do cancelled image loads happen only when the page itself is reloaded? Reloads 12 times at different moments of a load. */
+import { open } from "./lib.mjs"; const { b, p } = await open(1280, 720); let leaving = false; const during = [], other = [];
+p.on("requestfailed", (r) => (leaving ? during : other).push(r.failure()?.errorText + " " + r.url().split("/").at(-1)));
+for (let i = 0; i < 12; i++) { await p.evaluate(() => __ol.begin(4242)); await p.evaluate(() => { for (const n of ["rei_play", "rei_hurt", "enemy_choir", "bg_exchange", "bg_booth"]) { const im = new Image(); im.src = `art/${n}.webp?`+Math.random(); } }); await p.waitForTimeout(i % 4); leaving = true; await p.reload(); leaving = false; await p.waitForSelector(".splash"); await p.waitForTimeout(250); await p.keyboard.press("Enter"); await p.waitForSelector(".title nav"); }
+console.log(JSON.stringify({ duringReload: during.length, sample: [...new Set(during.map((x) => x.split("?")[0]))].slice(0, 5), otherTimes: other })); await b.close();

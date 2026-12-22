@@ -15,6 +15,9 @@ bo.070 R:wry | You could've left me the tin.
 bo.080 M:warm | I am leaving you the tin, you idiot. That's what I'm doing.
 bo.090 T:warm | It's very good coffee.
 bo.100 N | It's terrible coffee. I drink all of it.
+bo.110 M:neutral | Mind your elbow. That reel's every open call this station ever kept. Two hundred and twelve of them.
+bo.120 R:neutral | On one reel?
+bo.130 M:neutral | They weren't very long calls. It'll play once more before the batteries go, and I'd rather that wasn't your elbow.
 @cast midori:left:neutral rei:center:neutral toba:right:grave
 :if evidence=exchange
 bo.200 R:neutral | It needs one fare. My brother found that out in '92 and typed "never" in the box, and it held for seven years.

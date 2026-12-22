@@ -31,7 +31,7 @@ ex.300 N | The cord goes in with a click I can feel in my teeth. All along the w
 @cast rei:left:shock
 ex.310 S@line | Come home. — It's getting cold. — I'm not angry. — Are you there? — Come home, come home.
 ex.320 N | There's an open cable shaft behind the board, and my left foot is already moving toward it.
-ex.330 M@radio:worried | They jumped when you plugged in! Rei, they can hear your machine. Every time there's a tape loaded, another one joins in!
+ex.330 M@radio:worried | They jumped when you plugged in! It's your machine they're listening for. Load a tape, Rei, and you'll wake up another one!
 ex.340 R:determined | Then I'll only say what I have to.
 :battle choir
 @bg exchange

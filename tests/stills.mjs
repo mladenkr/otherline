@@ -1,0 +1,5 @@
+/** Captures every story illustration with its interface. node tests/stills.mjs OUT WxH */
+import { open } from "./lib.mjs"; import fs from "node:fs"; const [, , out, size = "1920x1080"] = process.argv; const [w, h] = size.split("x").map(Number); fs.mkdirSync(out, { recursive: true }); const { b, p, errs } = await open(w, h);
+const list = JSON.parse(fs.readFileSync("private/pcs.json", "utf8")).cg; if (!list) throw new Error("rebuild first"); let n = 0;
+for (const [scene, pc, id, bg, time, ev] of list) { await p.evaluate(([scene, pc, bg, time, ev]) => __ol.jump({ scene, pc, flags: { disclose: "keep", route: "exchange" }, stage: { bg, music: "none", cast: {}, cg: "", fx: "", time, chapter: "", evidence: ev } }), [scene, pc, bg, time, ev]); await p.waitForSelector("#cg.on img"); await p.waitForSelector(".talk.full", { timeout: 9000 }).catch(() => errs.push("no text at " + id)); await p.waitForTimeout(300); await p.screenshot({ path: `${out}/cg_${String(++n)}_${id}.png` }); }
+console.log(JSON.stringify({ size, stills: n, errs })); await b.close();
