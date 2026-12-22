@@ -1,5 +1,5 @@
 === opening
-@chapter Platform 04 · 7 September 1999, a little after midnight
+@chapter Platform 04 · The night of 7 September 1999
 @bg platform_quiet
 @music station
 @cast rei:left:neutral midori:right:wry
@@ -102,6 +102,7 @@ ca.520 N | I get a fistful of his sleeve, and brace.
 
 === aftermath
 @bg platform_gate_dead
+@time 00:26
 @music investigate
 @cast rei:left:tired onodera:right:awake
 af.010 N | The gate coughs once and dies with its little steel jaw open. A real paper ticket drops out of it.
@@ -147,8 +148,9 @@ af.400 N | The recorder's warm against my ribs. Do I let him hear it?
 :if disclose=share
 @cast rei:left:hurt toba:right:grave
 af.500 H@tape | —The one with the key, don't let her on, whatever it says to her. She'll think—
+af.505 N | The phone beside us clicks, very softly. It was listening too.
 af.510 R:hurt | My brother. He's been missing since '92.
-af.520 T:grave | He's trying to keep somebody off. I've listened to these for eleven years, and I've never heard one do that.
+af.520 T:grave | He's trying to keep somebody off. I've listened to these for nine years, and I've never heard one do that.
 af.530 N | He's looking at the key on the cord round my neck. Then he sees me see it.
 af.540 T:neutral | I was going to ask you to burn it. I withdraw the request.
 af.550 R:neutral | You've thought of something.
@@ -168,6 +170,8 @@ af.700 T:neutral | I'll stay with the phones. I've plenty of string.
 :goto fork
 
 === fork
+@time 00:34
+@fx lamp
 @bg platform_gate_dead
 @cast rei:left:determined
 fk.010 M@radio:neutral | I have two threads and time to pull one. First: that call came in on a trunk from the old sorting floor, two levels under me. It's been sealed since '92.

@@ -24,11 +24,11 @@
   "flavour":"The city always owes somebody ten yen.",
   "art":"A ten-yen coin dropping into the steel cup of a red public telephone"},
  {"id":"cross","name":"Cross-Talk","cost":2,"kind":"cut","play":[["cut",13]],"tape":[["cutCall",0]],
-  "playText":"Cut 13.","tapeText":"Cut as much as the whole call.",
+  "playText":"Cut 13.","tapeText":"Cut equal to the whole call.",
   "flavour":"Let it hear itself.",
   "art":"Two telephone receivers facing each other, their coiled cords knotted together"},
  {"id":"splice","name":"Splice","cost":1,"kind":"other","play":[["return",0]],"tape":[["copy",0]],
-  "playText":"Your last played card returns to hand.","tapeText":"Repeat your last played card's TAPE side.",
+  "playText":"Take back your last played card.","tapeText":"Repeat your last play's TAPE side.",
   "needsLast":true,
   "flavour":"A razor, a block, and steady hands.",
   "art":"Razor blade and splicing block on a desk, brown tape curling like ribbon"},
@@ -45,7 +45,7 @@
   "flavour":"Feed the machine its own noise.",
   "art":"A loop of tape stretched around a pencil and two reels, glowing with friction"},
  {"id":"clear","name":"Stand Clear","cost":1,"kind":"cut","play":[["cutBrace",0]],"tape":[["brace",4],["reflect",1]],
-  "playText":"Cut as much as your Brace.","tapeText":"Brace 4. All Brace that holds also Cuts.",
+  "playText":"Cut equal to your Brace.","tapeText":"Brace 4. Brace that holds also Cuts.",
   "flavour":"Behind the yellow line, please.",
   "art":"A white-gloved palm raised over a yellow platform edge, wind bending the sleeve"}
 ]

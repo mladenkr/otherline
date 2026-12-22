@@ -1,6 +1,8 @@
 === booth
-@chapter Platform 04 · The attendant's booth · 00:58
+@chapter Platform 04 · The attendant's booth
 @bg booth
+@fx off
+@time 00:58
 @music booth
 @cast midori:left:warm rei:center:tired toba:right:neutral
 bo.010 M:warm | Mr. Onodera is asleep under my good blanket. Here. It's from the machine, so it's technically stolen.
@@ -24,7 +26,7 @@ bo.260 M:neutral | If it carries nobody tonight, it lapses. If it carries one pe
 bo.270 R:neutral | And there's a message clipped to the order. Don't let her board. The one with the key.
 :end
 :if disclose=share
-bo.300 T:grave | I said I'd like to be sure. I'm sure now, and I'm sorry. The phones have been asking for a Kurose for nine nights. I came here to find him and keep him off the platform.
+bo.300 T:grave | I said I'd like to be sure. I'm sure now, and I'm sorry. The phones have been asking for a Kurose all week, ever since somebody began testing new dates. I came here to find him and keep him off the platform.
 bo.310 T:grave | It never occurred to me that I was looking for a woman. Miss Kurose, what is that round your neck?
 @cg key_reveal
 bo.320 N | It's a key.
@@ -33,7 +35,7 @@ bo.330 N | He wasn't warning me about somebody. He was warning somebody about me
 @cast midori:left:worried rei:center:hurt toba:right:hurt
 bo.340 R:hurt | You knew on the platform.
 bo.350 T:hurt | I guessed. Last winter I told a woman whose voice it was on the line. She thanked me, and then she walked toward it. I'm not quick to say these things any more.
-bo.360 T:warm | Since we're being honest. On Thursdays I ring a box in Ueno, and my father tells me that dinner's at seven. He died in 1981. I know just what it is, and I've never missed a week.
+bo.360 T:warm | Since we're being honest. On Thursdays I ring a box in Ueno, and my father tells me that dinner's at seven. He died in 1990. I know just what it is, and I've never missed a week.
 bo.370 R:warm | What does he make?
 bo.380 T:warm | He never says. I've always supposed it was mackerel.
 bo.390 T:neutral | I bought a ticket for tonight. One fare is one fare, and I thought it might as well be mine. I'd rather hand it to him and stay out here, if you'll have me.
@@ -47,10 +49,10 @@ bo.430 N | He wasn't warning me about somebody. He was warning somebody about me
 @cg off
 @cast midori:left:worried rei:center:determined toba:right:hurt
 bo.440 R:determined | It isn't a line fault, Mr. Toba. It's my brother, and it's about me. You read my name an hour ago. What do you know?
-bo.450 T:hurt | That the phones have been asking for a Kurose for nine nights. And that the last person I told such a thing thanked me, and walked toward it.
+bo.450 T:hurt | That the phones have been asking for a Kurose all week, ever since somebody began testing new dates. And that the last person I told such a thing thanked me, and walked toward it.
 bo.460 R:hurt | You could have said.
 bo.470 T:neutral | You could have, too.
-bo.480 N | It's fair, and neither of us enjoys it. But nobody's played that tape since it came off the wire, and it's still sitting in the machine, as clean as he left it.
+bo.480 N | It's fair, and neither of us enjoys it. But I never played that tape out loud, so the line hasn't heard it. It's still sitting in the machine. The train won't be expecting him.
 :end
 bo.500 M:worried | Then you leave. Now, with me, up the stairs. I'll put my coat over your head.
 bo.510 R:determined | Nineteen phones, Midori. It's got my number. If I run, it tries again on Thursday, with thirty-one platforms to do it on. Tonight it's only got the one door.
@@ -66,8 +68,10 @@ bo.560 M:neutral | Fifteen minutes. Do something useful with them. That includes
 :goto arrival
 
 === arrival
-@chapter 25:16
+@chapter Railway time · 25:16
 @bg platform_quiet
+@time 01:16
+@evidence none
 @music none
 @cast midori:left:worried rei:center:neutral toba:right:grave
 ar.010 N | One minute. The platform's so quiet that I can hear the clock deciding.
@@ -76,6 +80,7 @@ ar.010 N | One minute. The platform's so quiet that I can hear the clock decidin
 @bg platform_train
 @cg arrival
 @sfx train
+@time 01:17
 @music arrival
 ar.020 N | It comes in warm. After an hour of dark, that's what I notice first: orange light all along the platform, straps swinging, seats that look as if someone's just got up.
 ar.030 N | And everybody I've ever waited for could be behind that glass.

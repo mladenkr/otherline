@@ -1,0 +1,44 @@
+seeds per cell: 1000
+
+offense / choir / random: chapter clear 1.0%  first-loss ticket 0, choir 5, conductor 985
+   ticket    turns 3 (p10 2, p90 3)  steps lost 8.7  rec 0.0  skipped-rec 0.0  howls 0.0
+   choir     turns 4 (p10 4, p90 5)  steps lost 17.6  rec 0.0  skipped-rec 0.0  howls 0.0
+   conductor turns 4 (p10 3, p90 5)  steps lost 36.9  rec 0.0  skipped-rec 0.0  howls 0.0  repeats 3.0
+
+offense / hound / random: chapter clear 0.0%  first-loss ticket 0, hound 441, conductor 559
+   ticket    turns 3 (p10 2, p90 3)  steps lost 8.7  rec 0.0  skipped-rec 0.0  howls 0.0
+   hound     turns 3 (p10 3, p90 4)  steps lost 27.0  rec 0.0  skipped-rec 0.0  howls 0.0
+   conductor turns 3 (p10 3, p90 5)  steps lost 32.7  rec 0.0  skipped-rec 0.0  howls 0.0  repeats 2.9
+
+norecord / choir / random: chapter clear 78.9%  first-loss ticket 0, choir 0, conductor 211
+   ticket    turns 3 (p10 3, p90 3)  steps lost 3.1  rec 0.0  skipped-rec 0.3  howls 0.0
+   choir     turns 5 (p10 4, p90 6)  steps lost 6.4  rec 0.0  skipped-rec 0.5  howls 0.0
+   conductor turns 8 (p10 7, p90 12)  steps lost 30.6  rec 0.0  skipped-rec 0.5  howls 0.0  repeats 2.4
+
+norecord / hound / random: chapter clear 82.4%  first-loss ticket 0, hound 0, conductor 176
+   ticket    turns 3 (p10 3, p90 3)  steps lost 3.1  rec 0.0  skipped-rec 0.3  howls 0.0
+   hound     turns 4 (p10 4, p90 5)  steps lost 22.8  rec 0.0  skipped-rec 0.5  howls 0.0
+   conductor turns 9 (p10 7, p90 12)  steps lost 26.0  rec 0.0  skipped-rec 0.5  howls 0.0  repeats 2.5
+
+always / choir / random: chapter clear 48.4%  first-loss ticket 0, choir 222, conductor 294
+   ticket    turns 3 (p10 3, p90 3)  steps lost 7.2  rec 2.8  skipped-rec 0.0  howls 0.8
+   choir     turns 5 (p10 3, p90 6)  steps lost 29.4  rec 4.2  skipped-rec 0.0  howls 1.0
+   conductor turns 6 (p10 4, p90 8)  steps lost 31.2  rec 5.0  skipped-rec 0.0  howls 1.2  repeats 1.8
+
+always / hound / random: chapter clear 84.9%  first-loss ticket 0, hound 2, conductor 149
+   ticket    turns 3 (p10 3, p90 3)  steps lost 7.2  rec 2.8  skipped-rec 0.0  howls 0.8
+   hound     turns 4 (p10 3, p90 5)  steps lost 22.6  rec 3.5  skipped-rec 0.0  howls 1.0
+   conductor turns 7 (p10 6, p90 8)  steps lost 27.6  rec 6.0  skipped-rec 0.0  howls 1.6  repeats 2.0
+
+aware / choir / random: chapter clear 93.2%  first-loss ticket 0, choir 0, conductor 68
+   ticket    turns 3 (p10 3, p90 3)  steps lost 3.9  rec 1.9  skipped-rec 0.0  howls 0.0
+   choir     turns 5 (p10 4, p90 6)  steps lost 10.3  rec 0.6  skipped-rec 0.5  howls 0.0
+   conductor turns 6 (p10 4, p90 8)  steps lost 24.2  rec 3.9  skipped-rec 0.0  howls 0.4  repeats 1.3
+   rewards taken {"deadair":289,"coin":286,"loop":293,"ground":279,"clear":286,"splice":277,"cross":290}
+
+aware / hound / random: chapter clear 96.3%  first-loss ticket 0, hound 0, conductor 37
+   ticket    turns 3 (p10 3, p90 3)  steps lost 3.9  rec 1.9  skipped-rec 0.0  howls 0.0
+   hound     turns 4 (p10 3, p90 4)  steps lost 17.4  rec 2.5  skipped-rec 0.0  howls 0.3
+   conductor turns 7 (p10 6, p90 8)  steps lost 21.8  rec 4.2  skipped-rec 0.0  howls 0.4  repeats 1.5
+   rewards taken {"deadair":289,"coin":286,"loop":293,"ground":279,"clear":286,"splice":277,"cross":290}
+done

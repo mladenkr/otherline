@@ -23,6 +23,7 @@ en.110 H@line | I was at work. I was sitting right here. It'd listened to us for
 en.120 H@line | I've never been so glad of anything in my life. So if she's there, if you've got her there, tell her. She did it right. She did it exactly right.
 en.130 H@line | Okay. Okay. That's everything.
 @cg off
+@evidence none
 @cast midori:left:hurt rei:center:hurt toba:right:hurt
 en.140 N | Seven years I've been lying in that bed, listening to it ring.
 @wait 1200
@@ -85,7 +86,7 @@ er.030 R:hurt | It'd be the only one left, and it'd be calling me.
 @cg reel_erase
 er.040 N | I press RECORD, and nobody says anything.
 @wait 1500
-er.050 N | It takes eleven minutes to put silence over two hundred and twelve people. We stand up for it. Nobody suggests it. We just find that we're standing.
+er.050 N | It takes twelve minutes to put silence over two hundred and twelve people. We stand up for it. Nobody suggests it. We just find that we're standing.
 @cg off
 @music erase
 @sfx hooks
@@ -108,8 +109,9 @@ er.180 M:warm | I'll write the report. "Fault cleared." I'll find somebody in Sa
 :goto coin
 
 === coin
-@chapter Platform 04 · 05:02
+@chapter Platform 04 · First light
 @bg platform_dawn
+@time 05:02
 @music none
 @cast rei:left:tired
 co.010 N | The first train's in ten minutes. Midori has gone to wake Mr. Onodera. Toba has gone round untying his string, because people will need the phones.

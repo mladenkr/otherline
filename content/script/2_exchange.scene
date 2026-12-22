@@ -1,6 +1,8 @@
 === exchange
 @chapter Kisaragi Exchange · Sorting floor
 @bg exchange
+@fx off
+@time 00:38
 @music investigate
 @cast rei:left:neutral
 ex.010 N | It's green down here, like the inside of a bottle. Forty desks, forty handsets on hooks, and a wall of cords that nobody bothered to unplug.
@@ -8,7 +10,7 @@ ex.020 M@radio:neutral | According to the plans it was called the Homeward Calli
 ex.030 R:neutral | Calling whom?
 ex.040 M@radio:neutral | Anyone still sitting there after the last train. Nobody listens to a chime, but they'd stop for a voice they knew. So the service kept calls from public phones, and when you didn't go home, it rang you up as your mother.
 ex.050 R:tired | That's horrible.
-ex.060 M@radio:worried | It worked. Eleven people that first year. I've got the thank-you letters here.
+ex.060 M@radio:worried | It worked. Fourteen people that first year. I've got the thank-you letters here.
 @cast rei:left:hurt
 ex.070 N | Desk seven has a mug with a toothbrush in it, and four pencil strokes on the edge of the blotter. They're small and neat, like someone counting.
 ex.080 N | Haru had a night job with the city that autumn. He told me he was sorting the post.

@@ -1,0 +1,420 @@
+[
+ {
+  "id": "rei_neutral",
+  "ratio": "3:4",
+  "refs": [],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. Calm neutral expression, relaxed stance, one hand resting on the recorder, looking to the viewer's right. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "rei_wry",
+  "ratio": "3:4",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. A dry half-smile and one raised eyebrow. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "rei_warm",
+  "ratio": "3:4",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. A small, genuine, tired smile, softened eyes. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "rei_tired",
+  "ratio": "3:4",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. Exhausted, shoulders dropped, eyes half closed, rubbing the back of her neck. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "rei_shock",
+  "ratio": "3:4",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. Startled, eyes wide, lips parted, one hand flying to her headphones cord. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "rei_hurt",
+  "ratio": "3:4",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. Trying not to cry, brows drawn up, looking down and aside, one hand closed round the key at her neck. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "rei_determined",
+  "ratio": "3:4",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. Resolute, jaw set, brows low, leaning forward, one finger on the recorder's button. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "rei_play",
+  "ratio": "3:4",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. Action pose: lunging toward the viewer's right, thrusting out a telephone lineman's test handset with a trailing cord in one hand, shouting, vest flying. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "rei_record",
+  "ratio": "3:4",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. Action pose: turned side-on, silent, holding the recorder up in front of her chest and pressing its orange key with her thumb, eyes locked toward the viewer's right. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "midori_neutral",
+  "ratio": "3:4",
+  "refs": [],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Midori Kirishima, a tall 31-year-old Japanese woman and systems engineer. Long green-black hair in a high ponytail, round thin-framed glasses, a bright yellow raincoat worn open over a cream blouse and dark green skirt, a walkie-talkie clipped to her pocket. Composed, attentive, holding a clipboard, looking to the viewer's left. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "midori_wry",
+  "ratio": "3:4",
+  "refs": [
+   "midori_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Midori Kirishima, a tall 31-year-old Japanese woman and systems engineer. Long green-black hair in a high ponytail, round thin-framed glasses, a bright yellow raincoat worn open over a cream blouse and dark green skirt, a walkie-talkie clipped to her pocket. A teasing sideways smile, pushing her glasses up with one finger. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "midori_warm",
+  "ratio": "3:4",
+  "refs": [
+   "midori_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Midori Kirishima, a tall 31-year-old Japanese woman and systems engineer. Long green-black hair in a high ponytail, round thin-framed glasses, a bright yellow raincoat worn open over a cream blouse and dark green skirt, a walkie-talkie clipped to her pocket. A broad affectionate smile, head tilted. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "midori_worried",
+  "ratio": "3:4",
+  "refs": [
+   "midori_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Midori Kirishima, a tall 31-year-old Japanese woman and systems engineer. Long green-black hair in a high ponytail, round thin-framed glasses, a bright yellow raincoat worn open over a cream blouse and dark green skirt, a walkie-talkie clipped to her pocket. Anxious, biting her lip, gripping the walkie-talkie. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "midori_hurt",
+  "ratio": "3:4",
+  "refs": [
+   "midori_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Midori Kirishima, a tall 31-year-old Japanese woman and systems engineer. Long green-black hair in a high ponytail, round thin-framed glasses, a bright yellow raincoat worn open over a cream blouse and dark green skirt, a walkie-talkie clipped to her pocket. Guilty and sad, looking down, glasses slightly low, arms wrapped round herself. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "midori_shock",
+  "ratio": "3:4",
+  "refs": [
+   "midori_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Midori Kirishima, a tall 31-year-old Japanese woman and systems engineer. Long green-black hair in a high ponytail, round thin-framed glasses, a bright yellow raincoat worn open over a cream blouse and dark green skirt, a walkie-talkie clipped to her pocket. Astonished, mouth open, one hand raised. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "toba_neutral",
+  "ratio": "3:4",
+  "refs": [],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Reiji Toba, a lean 44-year-old Japanese man and street exorcist. Grey-streaked dark hair tied back low, neat moustache, kind heavy-lidded eyes. A long plum-coloured coat over a grey waistcoat and collarless shirt, bright red cord wound round his left wrist, blank paper tags hanging from his belt. Courteous and composed, hands loosely folded, looking to the viewer's left. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "toba_warm",
+  "ratio": "3:4",
+  "refs": [
+   "toba_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Reiji Toba, a lean 44-year-old Japanese man and street exorcist. Grey-streaked dark hair tied back low, neat moustache, kind heavy-lidded eyes. A long plum-coloured coat over a grey waistcoat and collarless shirt, bright red cord wound round his left wrist, blank paper tags hanging from his belt. A gentle crinkled smile. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "toba_grave",
+  "ratio": "3:4",
+  "refs": [
+   "toba_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Reiji Toba, a lean 44-year-old Japanese man and street exorcist. Grey-streaked dark hair tied back low, neat moustache, kind heavy-lidded eyes. A long plum-coloured coat over a grey waistcoat and collarless shirt, bright red cord wound round his left wrist, blank paper tags hanging from his belt. Serious, chin lowered, a length of red cord stretched between his hands. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "toba_hurt",
+  "ratio": "3:4",
+  "refs": [
+   "toba_neutral"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Reiji Toba, a lean 44-year-old Japanese man and street exorcist. Grey-streaked dark hair tied back low, neat moustache, kind heavy-lidded eyes. A long plum-coloured coat over a grey waistcoat and collarless shirt, bright red cord wound round his left wrist, blank paper tags hanging from his belt. Quiet grief, eyes lowered, one hand over the red cord on his wrist. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "onodera_asleep",
+  "ratio": "3:4",
+  "refs": [],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Mr. Onodera, a round-faced 60-year-old Japanese office worker with thinning grey hair, a rumpled blue-grey suit, loosened striped tie and a cardigan. Sleepwalking: eyes closed, a faint happy smile, one arm reaching forward. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "onodera_awake",
+  "ratio": "3:4",
+  "refs": [
+   "onodera_asleep"
+  ],
+  "group": "cast",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Exactly the same character, costume, equipment, proportions, head size, head position and framing as the reference image. Change only the expression and gesture. Single character, front three-quarter view, visible from the top of the head to mid-thigh, centred, the whole head inside the frame with a little space above it, arms inside the frame. Mr. Onodera, a round-faced 60-year-old Japanese office worker with thinning grey hair, a rumpled blue-grey suit, loosened striped tie and a cardigan. Awake, embarrassed and confused, one hand on his head. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "enemy_ticket",
+  "ratio": "1:1",
+  "refs": [],
+  "group": "enemy",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Full creature or object visible, centred, facing the viewer's left, strong readable silhouette. A haunted 1980s Japanese railway staff ticket gate that has come to life: cream enamel and steel cabinet, a big hinged ticket-punch jaw with chrome teeth hanging open, two round red signal lamps like eyes, long ribbons of blank punched paper tickets streaming out of its mouth, cables for legs. Menacing and slightly comic. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "enemy_choir",
+  "ratio": "1:1",
+  "refs": [],
+  "group": "enemy",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Full creature or object visible, centred, facing the viewer's left, strong readable silhouette. A towering spirit made of dozens of vintage cream, green and red telephone receivers hanging on coiled cords, arranged like a many-headed church choir with every mouthpiece open as if singing, cords braided into a robe, small red switchboard lamps glowing within. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "enemy_hound",
+  "ratio": "1:1",
+  "refs": [],
+  "group": "enemy",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Full creature or object visible, centred, facing the viewer's left, strong readable silhouette. A large lean guard dog built entirely from broken railway signal lamps: faceted amber, red and blue-violet glass shards, black iron ribs, one amber lamp glowing in its chest, an old leather collar. Crouched low and about to spring toward the viewer's left. Beautiful and sad. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "enemy_conductor",
+  "ratio": "3:4",
+  "refs": [],
+  "group": "enemy",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Full creature or object visible, centred, facing the viewer's left, strong readable silhouette. The Last Conductor: an impossibly tall, slim old-fashioned railway conductor's uniform with nobody inside it. A midnight-blue double-breasted greatcoat with vermilion piping and brass buttons, a peaked cap floating above the collar, spotless white gloves floating at the cuffs, and where the face should be only overlapping rings of warm orange light like sound waves from a loudspeaker. He leans forward with one white glove extended in courteous invitation. Plain perfectly flat solid bright magenta (#FF00FF) background with no shadow, no gradient and no floor, no magenta anywhere on the figure. "
+ },
+ {
+  "id": "bg_platform_quiet",
+  "ratio": "16:9",
+  "refs": [],
+  "group": "bg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide establishing background for a visual novel, empty of people, eye-level camera, calm open space in the lower third and in the middle, any signs blank. Platform 04 of an old suburban Tokyo commuter station in 1999: concrete platform with a bright yellow safety edge, painted steel pillars, an analogue clock, wooden benches, one red public telephone on a post at the left, tracks at the right. Just after midnight, after a typhoon: lavender night sky, cobalt shadows, small puddles, lived-in houses with a few warm windows beyond the fence."
+ },
+ {
+  "id": "bg_platform_gate",
+  "ratio": "16:9",
+  "refs": [
+   "bg_platform_quiet"
+  ],
+  "group": "bg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide establishing background for a visual novel, empty of people, eye-level camera, calm open space in the lower third and in the middle, any signs blank. Exactly the same station platform as the reference image, seen from further along: at the far end an old staff ticket gate stands with its small lamps lit red and cream, deep cobalt shadows, lavender sky."
+ },
+ {
+  "id": "bg_platform_train",
+  "ratio": "16:9",
+  "refs": [
+   "bg_platform_quiet"
+  ],
+  "group": "bg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide establishing background for a visual novel, empty of people, eye-level camera, calm open space in the lower third and in the middle, any signs blank. Exactly the same station platform as the reference image, now with a single old-fashioned railcar standing at the right with its doors open, its empty interior blazing warm orange and vermilion, light spilling across the platform, swinging hand straps, empty velvet seats. Inviting and threatening."
+ },
+ {
+  "id": "bg_platform_dawn",
+  "ratio": "16:9",
+  "refs": [
+   "bg_platform_quiet"
+  ],
+  "group": "bg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide establishing background for a visual novel, empty of people, eye-level camera, calm open space in the lower third and in the middle, any signs blank. Exactly the same station platform as the reference image at first light: pale peach and lavender sky, long soft blue shadows, clean wet concrete, the red public telephone catching the first sun."
+ },
+ {
+  "id": "bg_exchange",
+  "ratio": "16:9",
+  "refs": [],
+  "group": "bg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide establishing background for a visual novel, empty of people, eye-level camera, calm open space in the lower third and in the middle, any signs blank. A sealed underground telephone sorting room from 1987: rows of small desks each with a cream handset on a hook, a great wall of switchboard jacks and tangled coloured cords, cream enamel cabinets, small red lamps, brass fittings. Bottle-green light, dust, a mug on one desk."
+ },
+ {
+  "id": "bg_crossing",
+  "ratio": "16:9",
+  "refs": [],
+  "group": "bg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide establishing background for a visual novel, empty of people, eye-level camera, calm open space in the lower third and in the middle, any signs blank. A flooded level crossing in a low suburban street at night after a typhoon: striped barriers lowered, amber lamps reflected in still violet water, a small wooden signal box with one lit window on the right, tracks crossing the foreground, vending machine glow far off."
+ },
+ {
+  "id": "bg_booth",
+  "ratio": "16:9",
+  "refs": [],
+  "group": "bg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide establishing background for a visual novel, empty of people, eye-level camera, calm open space in the lower third and in the middle, any signs blank. Inside a small station attendant's booth at night: warm cream walls, orange desk lamp, kettle, three paper coffee cups, a taped-shut biscuit tin, a large open-reel tape machine built into the wall, a window looking out on a cobalt platform."
+ },
+ {
+  "id": "bg_title",
+  "ratio": "16:9",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "bg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Key art. Rei Kurose, a 28-year-old Japanese woman and night-shift telephone technician. Chin-length straight black hair with a blunt fringe, a blue pencil tucked behind her right ear, tired intelligent dark eyes. Orange canvas work vest with a small blank cloth name patch over navy overalls with rolled sleeves, a small worn brass key on a dark cord round her neck, and a boxy cream-and-orange portable cassette recorder on a black strap across her chest at hip height. She stands at the right third of the picture on a yellow platform edge beside a ringing red public telephone, one hand hovering over the receiver, lavender typhoon-cleared night sky, small warm windows, and the distant orange headlamp of a train that should not be running. The left half is open sky and quiet shapes."
+ },
+ {
+  "id": "cg_memory_key",
+  "ratio": "16:9",
+  "refs": [],
+  "group": "cg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide story illustration, cinematic composition, important detail kept above the lower quarter. 1970s summer dusk on the outdoor stair of a small Japanese apartment block: a girl of nine and her brother of seven sit side by side on the steps in shorts and T-shirts, sharing an ice lolly, one brass key on a string held between them, a red public telephone at the foot of the stair."
+ },
+ {
+  "id": "cg_key_reveal",
+  "ratio": "16:9",
+  "refs": [
+   "rei_neutral"
+  ],
+  "group": "cg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide story illustration, cinematic composition, important detail kept above the lower quarter. Close view of the worn brass key on a dark cord resting against the orange vest and navy overalls of the woman in the reference image, her fingers just touching it, her face visible to the lips and eyes at the top of the frame as she realises something. Warm lamp on one side, cobalt on the other."
+ },
+ {
+  "id": "cg_arrival",
+  "ratio": "16:9",
+  "refs": [
+   "rei_neutral",
+   "midori_neutral",
+   "toba_neutral"
+  ],
+  "group": "cg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide story illustration, cinematic composition, important detail kept above the lower quarter. A single driverless old railcar glides into a dark station platform, windows blazing vermilion and gold, light sweeping across three small figures seen from behind: a woman in an orange vest, a tall woman in a yellow raincoat and a man in a long plum coat."
+ },
+ {
+  "id": "cg_haru_desk",
+  "ratio": "16:9",
+  "refs": [
+   "bg_exchange"
+  ],
+  "group": "cg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide story illustration, cinematic composition, important detail kept above the lower quarter. 1992, night. A thin 19-year-old Japanese man with untidy black hair, a striped shirt and a shy embarrassed half-smile leans close to a desk microphone in a green-lit telephone sorting room, one hand on a reel-to-reel recorder, a mug with a toothbrush in it beside him."
+ },
+ {
+  "id": "cg_city_listens",
+  "ratio": "16:9",
+  "refs": [],
+  "group": "cg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide story illustration, cinematic composition, important detail kept above the lower quarter. A montage of four slanted panels: ordinary people across a 1999 Tokyo night stop walking and look up at old loudspeakers: a woman with one shoe on, two schoolboys on a stair, an old man in pyjamas and coat, a nurse on a bicycle. Hopeful, bright cobalt, yellow and vermilion."
+ },
+ {
+  "id": "cg_reel_erase",
+  "ratio": "16:9",
+  "refs": [
+   "rei_neutral",
+   "midori_neutral",
+   "toba_neutral"
+  ],
+  "group": "cg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide story illustration, cinematic composition, important detail kept above the lower quarter. Three people stand in silence with heads bowed in a small warm booth around a large turning open-reel tape machine: the woman in the orange vest nearest, the tall woman in the yellow raincoat, the man in the plum coat. A small cassette lies on top of the reel."
+ },
+ {
+  "id": "cg_coin_key",
+  "ratio": "16:9",
+  "refs": [],
+  "group": "cg",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Wide story illustration, cinematic composition, important detail kept above the lower quarter. Extreme close-up of the steel coin-return cup of a red Japanese public telephone at dawn: lying inside it is a freshly cut, shiny, sharp-edged brass key instead of a coin. A woman's fingers hold the little flap open. Peach morning light, crisp reflections."
+ },
+ {
+  "id": "card_isolate",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. Rei's gloved hand pulling a brass jumper from a terminal block, one tiny spark."
+ },
+ {
+  "id": "card_hold",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. Two hands gripping a yellow platform handrail while a coat blows toward the track."
+ },
+ {
+  "id": "card_tone",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. A lineman's test handset with a clean sine wave crossing the night sky above rooftops."
+ },
+ {
+  "id": "card_patch",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. A coiled red patch cord on a cream switchboard, its plug halfway into a jack."
+ },
+ {
+  "id": "card_key",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. Two children on an apartment stair at dusk, one key on a string between them."
+ },
+ {
+  "id": "card_coin",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. A ten-yen coin dropping into the steel cup of a red public telephone."
+ },
+ {
+  "id": "card_cross",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. Two telephone receivers facing each other, their coiled cords knotted together."
+ },
+ {
+  "id": "card_splice",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. Razor blade and splicing block on a desk, brown tape curling like ribbon."
+ },
+ {
+  "id": "card_ground",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. A green ground cable clamped to a rusty stake in wet earth beside the rails."
+ },
+ {
+  "id": "card_deadair",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. An empty radio studio, red ON AIR lamp lit, the microphone alone in the light."
+ },
+ {
+  "id": "card_loop",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. A loop of tape stretched around a pencil and two reels, glowing with friction."
+ },
+ {
+  "id": "card_clear",
+  "ratio": "4:3",
+  "refs": [],
+  "group": "card",
+  "prompt": "Original hand-painted Japanese anime adventure-game illustration in the style of early-1990s cel and gouache game art. Confident black ink contours of varying weight, flat vivid local colour, two or three hard-edged shadow values in cobalt and sea-green, sparse highlights, visible gouache texture in the background. Adult proportions, small natural eyes, warm sculpted faces. Clean colour with no sepia or brown cast, no overall teal filter, no neon skyline, no photorealism, no 3D render, no text, no lettering, no watermark, no border. Small collectible-card illustration with the bold flat composition of a Japanese woodblock print, one clear subject filling the frame, limited palette of four strong colours. A white-gloved palm raised over a yellow platform edge, wind bending the sleeve."
+ }
+]
