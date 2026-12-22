@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OTHERLINE — DEAD AIR · Review page</title>
+<style>
+@font-face{font-family:Dela;src:url("fonts/dela-gothic-one-latin-400-normal.woff2")}@font-face{font-family:Bar;src:url("fonts/barlow-condensed-latin-600-normal.woff2")}
+body{margin:0;background:#f0e6cf;color:#14172b;font:18px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif}main{max-width:1080px;margin:0 auto;padding:48px 28px 90px}h1{font:400 44px/1.1 Dela,sans-serif;margin:0}h2{font:400 24px/1.2 Dela,sans-serif;margin:54px 0 12px}p,li{max-width:68ch}.sub{font:600 24px Bar,sans-serif;margin:8px 0 26px}video,img{width:100%;display:block;border:4px solid #14172b;box-sizing:border-box}figure{margin:0}figcaption{font:600 19px/1.35 Bar,sans-serif;padding:8px 2px 0}.g{display:grid;grid-template-columns:1fr 1fr;gap:26px}table{border-collapse:collapse}td{padding:7px 26px 7px 0;border-bottom:2px solid #cdbf9d;vertical-align:top}td:first-child{font:600 20px Bar,sans-serif;white-space:nowrap}code{background:#fffaf0;padding:2px 7px}a{color:#b5301a}@media(max-width:760px){.g{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>OTHERLINE — DEAD AIR</h1><p class="sub">Chapter 0: The Fourth Ring · version 1.0.0 · no spoilers on this page</p>
+<video controls preload="metadata" poster="shots/1080/01-title.jpg" src="gameplay.mp4"></video>
+<p>About 50 seconds of the real game with its own sound: title, opening lines, the first call, the first fight. A script pressed the keys. Two short gaps between scenes are skipped.</p>
+<h2>What it is</h2>
+<p>September 1999, after the last train. Rei Kurose repairs public phones. One of them rings, and it's a voice she knows. An illustrated mystery with four opponents to learn, of whom you meet three in one playthrough.</p>
+<p>In a fight you can see what is coming now and what is coming next. <b>Play</b> a card and it acts now. <b>Record</b> it and it acts next turn, stronger, but the tape adds hiss, and too much hiss costs you. Sometimes the best thing to put on the tape is nothing.</p>
+<h2>Play</h2>
+<p>Unpack <code>otherline-dead-air-1.0.0-linux.tar.gz</code> and run <code>./play.sh</code>, or open <code>game/index.html</code> in Firefox or Chromium. It needs no network and no installation. Use a desktop window of 1280×720 or larger, with sound.</p>
+<table><tr><td>Story</td><td>Enter, Space or click to go on · A auto · S skip · L log · Esc menu</td></tr><tr><td>Fights</td><td>1–8 pick a card · P play · R record · E eject · T end turn · D deck · Esc cancel</td></tr><tr><td>Length</td><td>Estimated 30–40 minutes for a first play. This is calculated from word count and turns; nobody has been timed.</td></tr><tr><td>Replay</td><td>Three story choices, two routes, two endings</td></tr></table>
+<h2>Captures</h2><div class="g">
+<figure><img loading="lazy" src="shots/1080/02-dialogue.jpg" alt="Two technicians talking on an empty platform at night"><figcaption>Dialogue</figcaption></figure>
+<figure><img loading="lazy" src="shots/1080/03-choice.jpg" alt="Three things to examine, listed over the scene"><figcaption>Things to look at</figcaption></figure>
+<figure><img loading="lazy" src="shots/1080/05-play-or-record.jpg" alt="A selected card with the results of playing and recording side by side"><figcaption>Play or record, with both results shown first</figcaption></figure>
+<figure><img loading="lazy" src="shots/1080/06-pending-recording.jpg" alt="The recorder holding a card for next turn"><figcaption>A recording waiting for next turn</figcaption></figure>
+<figure><img loading="lazy" src="shots/1080/07-enemy-turn.jpg" alt="The enemy's turn, two steps lost"><figcaption>The enemy's turn</figcaption></figure>
+<figure><img loading="lazy" src="shots/1080/08-reward.jpg" alt="Choosing one of three cards"><figcaption>Choosing a new card</figcaption></figure>
+</div>
+<h2>Known limits</h2><ul>
+<li>No voice acting. The music and sounds are synthesised, and only measured for loudness; nobody has judged them by ear yet.</li>
+<li>Clocks painted into the backgrounds don't match the story time. The clock in the corner is the right one.</li>
+<li>Not made for phones, tablets or gamepads. English only.</li>
+<li>Saves stay in the browser you use. Opening the file directly and using <code>./play.sh --serve</code> keep separate saves.</li></ul>
+<h2>The first thing to test with a new player</h2>
+<p>Say nothing and watch the first fight. By its third turn, can they tell you in their own words why they would record a card instead of playing it? If they can't, the rest of the game is resting on something they haven't been taught.</p>
+</main></body></html>

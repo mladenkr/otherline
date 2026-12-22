@@ -30,5 +30,8 @@ Restricted for one turn, then all branches played by the same bot over 24 re-shu
 ## Worked two turns (tests "record…", "listen…")
 Ticket Punch, signal 36, 30 steps. Turn 1, NOW Clip 6, NEXT Clip-clip 4×2. Record Isolate: moves 3→2, Hiss 0→1, signal still 36. Play Hold the Rail: Brace 6. End: 6 − 6 = 0 steps lost. Turn 2: the tape plays before the draw, 36 − 10 = 26.
 
+## Repetition (`node tools/repeat.ts 150`)
+The planning bot's most common turn: Ticket Punch 24%, Choir 24%, Hound 17%, Conductor 6%. Turns using only Isolate and Hold the Rail: 36%, 39%, 24%, 5%. The Choir is the one to watch: it lasts longest among the first three.
+
 ## Blind spots
 The bots plan one turn deep and value steps against signal with fixed weights. They choose rewards at random. They do not get tired, misread a panel or panic. Clear rates describe the rules, not how hard a person will find it. Pure aggression loses to the Conductor almost every time; whether first-time players find that fair needs human testing. After a second defeat the game offers the same fight with 8 more steps.

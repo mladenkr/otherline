@@ -157,7 +157,7 @@ Gouache cels, strong ink, two or three shadow values, vivid local colour. No sep
 Four-note motif from the ring rhythm (two short pairs). Station: electric piano and a slow bass. Investigation: plucked line, tape flutter. Fights: drum machine, FM bass, motif in the lead. Finale: motif under a station-melody chime. Endings: the motif alone, and resolved. All synthesised in the browser at run time; no audio files.
 
 ## 11. Asset inventory (Magnific cap 1,000 credits; only Muse Image 2)
-3 cast sheets · 4 opponents · 8 backgrounds · 12 card illustrations · 1 title · 5 story illustrations · 2 special poses · corrections as needed. No paid work until catalog, balance and exact quotes are verified. See `PROGRESS.md`.
+52 in the game: Rei 9, Midori 6, Toba 4, Onodera 2, opponents 4, backgrounds 8 (one is the title), cards 12, story illustrations 7. 63 bought at 10 credits each, 630 in all; 11 were replaced. Prompts and references: `content/art-manifest.json`. Originals and the ledger stay in the git-ignored `private/`.
 
 ## 12. Weakest assumption
 That PLAY and RECORD are a real choice when a taped card is simply bigger. If recording is always right, the game is solved. **Test:** a headless prototype comparing fixed strategies on matched seeds, before any art. Results in `docs/BALANCE.md`.
