@@ -17,7 +17,7 @@ export function initAudio() {
   applyVolumes(); if (want) { const w = want; want = ""; music(w); }
   document.addEventListener("visibilitychange", () => { if (!ac) return; document.hidden ? ac.suspend().catch(() => {}) : ac.resume().catch(() => {}); });
 }
-export function applyVolumes() { if (!ac) return; const t = ac.currentTime; master.gain.setTargetAtTime(settings.mute ? 0 : 0.9, t, 0.03); mus.gain.setTargetAtTime(settings.music * 0.7, t, 0.03); sfxG.gain.setTargetAtTime(settings.sfx, t, 0.03); voiceG.gain.setTargetAtTime(settings.voice, t, 0.03); }
+export function applyVolumes() { if (!ac) return; const t = ac.currentTime; master.gain.setTargetAtTime(settings.mute ? 0 : 0.9, t, 0.03); mus.gain.setTargetAtTime(settings.music * 0.7, t, 0.03); sfxG.gain.setTargetAtTime(settings.sfx * 1.5, t, 0.03); voiceG.gain.setTargetAtTime(settings.voice, t, 0.03); }
 const hz = (m: number) => 440 * 2 ** ((m - 69) / 12);
 
 type Env = { a?: number; d?: number; s?: number; r?: number };
@@ -54,12 +54,14 @@ const T: Record<string, Trk> = {
   broadcast: { bpm: 84, bars: 4, chords: [F, G, AM, C], bass: "x---x---x---x-x-", keys: "x--x--x---x--x--", pad: 0.03, drums: { h: "--x---x---x---x-" }, lead: [81, _, 81, _, 76, _, 76, _, 79, _, 79, _, 74, _, 76, _], leadVoice: "bell" },
   erase: { bpm: 54, bars: 4, chords: [F, C, DM, AM], keys: "x---------------", pad: 0.02, lead: [_, _, _, _, _, _, _, _, 76, _, 76, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _], leadVoice: "flute" },
 };
+// Loudness trims from measured LUFS (tests/audio.mjs).
+const TRIM: Record<string, number> = { title: 2.3, station: 1.9, investigate: 2.9, dread: 2.5, ticket: 1.8, choir: 2.0, hound: 1.5, conductor: 1.5, arrival: 2.4, booth: 2.5, motif: 3.6, broadcast: 2.0, erase: 4 };
 export const TRACKS = Object.keys(T);
 export function music(name: string) {
   if (name === want) return; want = name; if (!ac) return;
   const t = ac.currentTime; if (trackGain) { const g = trackGain; g.gain.setTargetAtTime(0, t, 0.25); setTimeout(() => g.disconnect(), 1800); trackGain = null; }
   clearInterval(timer); track = name; if (!T[name]) return;
-  trackGain = ac.createGain(); trackGain.gain.setValueAtTime(0, t); trackGain.gain.linearRampToValueAtTime(1, t + 0.4); trackGain.connect(mus);
+  trackGain = ac.createGain(); trackGain.gain.setValueAtTime(0, t); trackGain.gain.linearRampToValueAtTime(TRIM[name] ?? 1, t + 0.4); trackGain.connect(mus);
   step = 0; nextT = t + 0.12; timer = window.setInterval(tick, 40); tick();
 }
 function tick() {

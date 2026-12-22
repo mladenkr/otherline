@@ -8,7 +8,7 @@ export function forecast(s: Battle, a: Action): Forecast {
   const b = look(s), { s: n, ev } = act(s, a), f = look(n);
   return { moves: [s.moves, n.moves], signal: [s.signal, n.signal], steps: [s.steps, n.steps], hiss: [s.hiss, n.hiss], howl: ev.some((e) => e.e === "howl"), nowLoss: [b.now, f.now], nextLoss: [b.next, f.next], draws: ev.filter((e) => e.e === "draw").length, wins: n.result === "win", loses: n.result === "lose", tapeWins: f.win };
 }
-const neg = (n: number) => (n ? `-${n} steps` : "you hold");
+const neg = (n: number) => String(n);
 const HINT = ["NOW lands when you end the turn. NEXT is the one after it. Pick a card: PLAY answers NOW. RECORD answers NEXT, and hits harder.",
   "A PUNCH is coming NEXT. Anything you record this turn will land on it.", "Leave the machine empty and it cools, and you draw one more card. Saying nothing is a move too."];
 export function runBattle(start: Battle, commit: (s: Battle, ev: Ev[]) => void): { done: Promise<Battle>; kill: () => void } {
@@ -80,8 +80,8 @@ export function runBattle(start: Battle, commit: (s: Battle, ev: Ev[]) => void):
     const next = (x: number | null) => (x == null ? "–" : neg(x));
     return h("div", { cls: "pv " + t }, go1, h("p", { cls: "eff" }, t === "play" ? d.playText : d.tapeText), h("ul", {}, row("Moves", f.moves[0], f.moves[1], f.moves[1] < f.moves[0]),
       t === "play" ? row("Signal", f.signal[0], f.signal[1]) : row("Hiss", f.hiss[0], f.howl ? "HOWL" : f.hiss[1], hc.howl || f.hiss[1] > f.hiss[0]), f.steps[0] !== f.steps[1] ? row("Steps", f.steps[0], f.steps[1], f.steps[1] < f.steps[0]) : null,
-      row("NOW costs", neg(f.nowLoss[0]), neg(f.nowLoss[1]), f.nowLoss[1] > f.nowLoss[0]), t === "record" ? row("NEXT costs", next(f.nextLoss[0]), f.tapeWins ? "you win" : next(f.nextLoss[1]), (f.nextLoss[1] ?? 0) > (f.nextLoss[0] ?? 0)) : null),
-      h("p", { cls: "note" }, f.wins ? "This ends it." : f.howl ? `The machine howls: -${RULES.howlSteps} steps, hiss cleared.` : f.draws ? `Draws ${f.draws}. Which card is unknown.` : t === "record" ? "Before any other cards you play." : ""));
+      row("Steps lost NOW", neg(f.nowLoss[0]), neg(f.nowLoss[1]), f.nowLoss[1] > f.nowLoss[0]), t === "record" && (f.nextLoss[1] != null || f.tapeWins) ? row("Steps lost NEXT", next(f.nextLoss[0]), f.tapeWins ? "you win" : next(f.nextLoss[1]), (f.nextLoss[1] ?? 0) > (f.nextLoss[0] ?? 0)) : null),
+      h("p", { cls: "note" }, f.wins ? "This ends it." : f.howl ? `Howl: -${RULES.howlSteps} steps now, hiss cleared.` : f.draws ? `Draws ${f.draws}. Which card is unknown.` : t === "record" ? "Before any other cards you play." : ""));
   }
   function draw(x: Battle = s, handOf: Battle = s) {
     const rep = def.repeat && x.last ? (CARD[x.last].kind === "cut" ? `an extra call of ${def.repeat}` : CARD[x.last].kind === "brace" ? `he regains ${def.repeat} signal` : "nothing useful") : null, sc = sel != null ? handOf.hand.find((c) => c.uid === sel) : null; pose = pose === "play" || pose === "record" || pose === "shock" ? (busy ? pose : face()) : face();

@@ -1,17 +1,17 @@
 # Progress
-Build 0.1.0 · 22 December 2026 · spent: **0 of 1,000 Magnific credits**
+Build 0.1.1 · 22 December 2026 · spent: **0 of 1,000 Magnific credits**
 
 | Milestone | State |
 |---|---|
 | 1 Preproduction | Done: `docs/DESIGN.md`, full script in `content/script/` |
 | 2 Mechanics prototype | Done: `docs/BALANCE.md` |
 | 3 End-to-end rough build | Done: whole chapter playable with stand-in art |
-| 4 Presentation | **Blocked on art.** Interface, music and effects are in; no audio listening pass yet |
+| 4 Presentation | **Blocked on art.** Interface, music and effects are in; audio measured (−20 to −25 LUFS, no clipping), not yet heard by a person |
 | 5 Review, final captures, recording, handoff | Not started |
 
 ## Checks on this build
 - 36 automated tests pass (rules 22, story 11, tactics 3).
-- Real-browser full runs: Chromium 1920×1080 and 1280×720, Firefox 1920×1080. Both routes, both endings, both tape choices; six of the eight combinations. All eight are walked headlessly.
+- Real-browser full runs: Chromium 1920×1080 and 1280×720, Firefox 1920×1080. Both routes, both endings, all eight story combinations. Defeat, plain retry and steadied retry exercised.
 - Reload mid-fight restores the exact state. Double-clicks commit once.
 - Extracted archive plays through offline.
 
@@ -24,4 +24,7 @@ Build 0.1.0 · 22 December 2026 · spent: **0 of 1,000 Magnific credits**
 ## Known issues
 - Characters, places and cards are plain drawn stand-ins.
 - Choice panels sit over the lower half of the cast; re-check against real art.
-- Defeat screen not yet captured in a browser run. Audio not yet reviewed by ear or recorded.
+- Gameplay recording not yet made. `tools/cutout.py` is tested only on a synthetic image.
+
+## Changes in 0.1.1
+Howl warning no longer hidden behind the recorder; menus draw above choices; gallery tiles fixed; music levels evened; Rei's last reflection rewritten because it contradicted the reveal.

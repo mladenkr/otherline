@@ -117,10 +117,10 @@ er.180 M:warm | I'll write the report. "Fault cleared." I'll find somebody in Sa
 co.010 N | The first train's in ten minutes. Midori has gone to wake Mr. Onodera. Toba has gone round untying his string, because people will need the phones.
 co.020 N | I finish the list. Eleven phones, two clocks.
 :if ending=broadcast
-co.030 N | Four rings. I used to think it was somebody asking to be let in. It turns out it was somebody trying to get me out, and I'd stayed where I was, and that was right.
+co.030 N | Four rings. For seven years that's been my brother, standing in the rain. It was never him. It was a machine that had learned to knock like him, and I stayed in bed, and that was right.
 co.040 N | If it rings like that again I'll know to let it.
 :else
-co.050 N | Four rings. I used to think it was somebody asking to be let in. It turns out it was somebody trying to get me out, and I'd stayed where I was, and that was right.
+co.050 N | Four rings. For seven years that's been my brother, standing in the rain. It was never him. It was a machine that had learned to knock like him, and I stayed in bed, and that was right.
 co.060 N | Nothing's ever going to ring like that again. I made sure of it.
 :end
 @ring4
